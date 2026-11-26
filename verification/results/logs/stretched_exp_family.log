@@ -1,0 +1,18 @@
+(1) T(h)/h  [= (1-E(U_h))/h]
+alpha=1.0: h=0.02:0.499983  h=0.05:0.499896  h=0.1:0.499584  h=0.2:0.498340  h=0.5:0.489837  h=1.0:0.462117  h=1.5:0.423433  h=2.0:0.380797  h=3.0:0.301716
+alpha=1.2: h=0.02:0.180443  h=0.05:0.217465  h=0.1:0.251401  h=0.2:0.292784  h=0.5:0.365118  h=1.0:0.426144  h=1.5:0.433506  h=2.0:0.404401  h=3.0:0.317577
+alpha=1.5: h=0.02:0.033618  h=0.05:0.053389  h=0.1:0.076325  h=0.2:0.111314  h=0.5:0.202805  h=1.0:0.372021  h=1.5:0.461588  h=2.0:0.441229  h=3.0:0.329642
+alpha=2.0: h=0.02:0.000000  h=0.05:0.000000  h=0.1:0.000000  h=0.2:0.000000  h=0.5:0.000733  h=1.0:0.300626  h=1.5:0.526299  h=2.0:0.481684  h=3.0:0.333251
+   alpha=1 exact check tanh(h/2)/h at h=0.5: 0.48983732480741826
+
+(2) N=4, explicit strictly ordered competitor: + at 0, - at L/2-d, + at L/2, - at L/2+d
+alpha=1.2 h=0.1: E(U)=0.974859900148065  E(comp)=0.970721575212984  E(comp)-E(U)=-0.00413832  check E(U)=1-T(h): -1.38e-30
+alpha=1.2 h=0.25: E(U)=0.922931192766326  E(comp)=0.908720455685895  E(comp)-E(U)=-0.0142107  check E(U)=1-T(h): 3.94e-31
+alpha=1.2 h=0.5: E(U)=0.817440892606972  E(comp)=0.786928044012265  E(comp)-E(U)=-0.0305128  check E(U)=1-T(h): 4.93e-31
+alpha=1.5 h=0.1: E(U)=0.992367521097412  E(comp)=0.988868605840984  E(comp)-E(U)=-0.00349892  check E(U)=1-T(h): -9.86e-32
+alpha=1.5 h=0.25: E(U)=0.968288269382011  E(comp)=0.949298698612568  E(comp)-E(U)=-0.0189896  check E(U)=1-T(h): 5.92e-31
+alpha=1.5 h=0.5: E(U)=0.898597396397167  E(comp)=0.813989603516942  E(comp)-E(U)=-0.0846078  check E(U)=1-T(h): 4.93e-31
+alpha=2.0 h=0.1: E(U)=1.0  E(comp)=1.0  E(comp)-E(U)=-1.43902e-26  check E(U)=1-T(h): 6.9e-31
+alpha=2.0 h=0.25: E(U)=1.0  E(comp)=0.999816646078871  E(comp)-E(U)=-0.000183354  check E(U)=1-T(h): 0.0
+alpha=2.0 h=0.5: E(U)=0.999633292157728  E(comp)=0.849687099566991  E(comp)-E(U)=-0.149946  check E(U)=1-T(h): 6.9e-31
+[measure] {"label": "stretched_exp_family", "agent": "run_all", "cmd": "python3 c3_stretched.py", "cwd": "/home/user/alternating-particle-chains/verification/independent/critic", "start_unix": 1795700203.039, "exit_code": 0, "wall_s": 0.61, "user_cpu_s": 0.575, "sys_cpu_s": 0.0, "cpu_s": 0.575, "avg_cores": 0.942, "peak_cores_sampled": 0.985, "peak_tree_rss_MiB": 17.5, "peak_tree_pss_MiB": 11.6, "max_single_proc_rss_MiB": 17.4, "peak_processes": 1, "machine_cores": 4}

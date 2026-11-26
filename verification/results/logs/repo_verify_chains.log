@@ -1,0 +1,10 @@
+Gaussian pair potential exp(-r^2/4), period = 4
+cell                 direct sum          Fourier sum
+uniform        0.999633292157728   0.999633292157728
+displaced      0.924751872822186   0.924751872822186
+Energy reduction: 0.074881419335542
+Verified strict Fourier bound and four sample displacements.
+kappa 0.2: energy 0.901961778622, gap bound 0.900569839213, uniform 0.900332005375
+kappa 1.0: energy 0.581856023009, gap bound 0.558815373639, uniform 0.537882842740
+kappa 3.0: energy 0.204535289445, gap bound 0.185283828407, uniform 0.094851746355
+[measure] {"label": "repo_verify_chains", "agent": "run_all", "cmd": "python3 code/verify_chains.py", "cwd": "/home/user/alternating-particle-chains", "start_unix": 1795700187.134, "exit_code": 0, "wall_s": 0.102, "user_cpu_s": 0.016, "sys_cpu_s": 0.0, "cpu_s": 0.016, "avg_cores": 0.155, "peak_cores_sampled": 0.0, "peak_tree_rss_MiB": 5.5, "peak_tree_pss_MiB": 2.1, "max_single_proc_rss_MiB": 15.5, "peak_processes": 1, "machine_cores": 4}

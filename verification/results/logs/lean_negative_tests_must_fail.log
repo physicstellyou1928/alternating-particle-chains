@@ -1,0 +1,94 @@
+/home/user/alternating-particle-chains/verification/independent/lean_audit/Negative.lean:31:2: error: linarith failed to find a contradiction
+case h
+a✝ : cellEnergy (3 / 2) (5 / 2) ≤ cellEnergy 1 3
+⊢ False
+failed
+/home/user/alternating-particle-chains/verification/independent/lean_audit/Negative.lean:34:53: error: unsolved goals
+case h.e'_3
+⊢ kernelWithoutSelf 3 - kernelWithoutSelf 2 + kernelWithoutSelf 1 - kernelWithoutSelf 0 -
+      (kernelWithoutSelf 0 - kernelWithoutSelf (-1) + kernelWithoutSelf (-2) - kernelWithoutSelf (-3) -
+          (kernelWithoutSelf 1 - kernelWithoutSelf 0 + kernelWithoutSelf (-1) - kernelWithoutSelf (-2)) +
+        (kernelWithoutSelf 2 - kernelWithoutSelf 1 + kernelWithoutSelf 0 - kernelWithoutSelf (-1))) =
+    kernelWithoutSelf (5 / 2) - kernelWithoutSelf 1 + kernelWithoutSelf (1 / 2) - kernelWithoutSelf 0 -
+      (kernelWithoutSelf 0 - kernelWithoutSelf (-(3 / 2)) + kernelWithoutSelf (-2) - kernelWithoutSelf (-(5 / 2)) -
+          (kernelWithoutSelf (3 / 2) - kernelWithoutSelf 0 + kernelWithoutSelf (-(1 / 2)) - kernelWithoutSelf (-1)) +
+        (kernelWithoutSelf 2 - kernelWithoutSelf (1 / 2) + kernelWithoutSelf 0 - kernelWithoutSelf (-(1 / 2))))
+
+case h.e'_4
+⊢ kernelWithoutSelf (5 / 2) - kernelWithoutSelf 1 + kernelWithoutSelf (1 / 2) - kernelWithoutSelf 0 -
+      (kernelWithoutSelf 0 - kernelWithoutSelf (-(3 / 2)) + kernelWithoutSelf (-2) - kernelWithoutSelf (-(5 / 2)) -
+          (kernelWithoutSelf (3 / 2) - kernelWithoutSelf 0 + kernelWithoutSelf (-(1 / 2)) - kernelWithoutSelf (-1)) +
+        (kernelWithoutSelf 2 - kernelWithoutSelf (1 / 2) + kernelWithoutSelf 0 - kernelWithoutSelf (-(1 / 2)))) =
+    kernelWithoutSelf 3 - kernelWithoutSelf 2 + kernelWithoutSelf 1 - kernelWithoutSelf 0 -
+      (kernelWithoutSelf 0 - kernelWithoutSelf (-1) + kernelWithoutSelf (-2) - kernelWithoutSelf (-3) -
+          (kernelWithoutSelf 1 - kernelWithoutSelf 0 + kernelWithoutSelf (-1) - kernelWithoutSelf (-2)) +
+        (kernelWithoutSelf 2 - kernelWithoutSelf 1 + kernelWithoutSelf 0 - kernelWithoutSelf (-1)))
+/home/user/alternating-particle-chains/verification/independent/lean_audit/Negative.lean:40:2: error: linarith failed to find a contradiction
+case h
+a✝ : gaussianEnergy uniform - 1 ≤ gaussianEnergy shifted
+⊢ False
+failed
+/home/user/alternating-particle-chains/verification/independent/lean_audit/Negative.lean:50:2: error: linarith failed to find a contradiction
+case h
+h0 : 0 ≤ weight
+h1 : weight < 1
+a✝ : energy shifted weight ≤ energy uniform weight
+⊢ False
+failed
+/home/user/alternating-particle-chains/verification/independent/lean_audit/Negative.lean:60:2: error: linarith failed to find a contradiction
+case h
+h0 : 0 ≤ weight
+h1 : weight < 1
+a✝ : energy uniform weight - energy shifted weight ≤ 1 / 10
+⊢ False
+failed
+/home/user/alternating-particle-chains/verification/independent/lean_audit/Negative.lean:64:2: error: linarith failed to find a contradiction
+⊢ False
+failed
+/home/user/alternating-particle-chains/verification/independent/lean_audit/Negative.lean:68:53: error: unsolved goals
+⊢ ((∑' (k : ℤ), Real.exp (-(3 + 4 * ↑k) ^ 2 / 4) - ∑' (k : ℤ), Real.exp (-(2 + 4 * ↑k) ^ 2 / 4) +
+            ∑' (k : ℤ), Real.exp (-(1 + 4 * ↑k) ^ 2 / 4) -
+          ∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) -
+        ((∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) -
+                  ∑' (k : ℤ), Real.exp (-(-1 + 4 * ↑k) ^ 2 / 4) +
+                ∑' (k : ℤ), Real.exp (-(-2 + 4 * ↑k) ^ 2 / 4) -
+              ∑' (k : ℤ), Real.exp (-(-3 + 4 * ↑k) ^ 2 / 4) -
+            ((∑' (k : ℤ), Real.exp (-(1 + 4 * ↑k) ^ 2 / 4) -
+                  ∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) +
+                ∑' (k : ℤ), Real.exp (-(-1 + 4 * ↑k) ^ 2 / 4) -
+              ∑' (k : ℤ), Real.exp (-(-2 + 4 * ↑k) ^ 2 / 4)) +
+          ((∑' (k : ℤ), Real.exp (-(2 + 4 * ↑k) ^ 2 / 4) - ∑' (k : ℤ), Real.exp (-(1 + 4 * ↑k) ^ 2 / 4) +
+              ∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) -
+            ∑' (k : ℤ), Real.exp (-(-1 + 4 * ↑k) ^ 2 / 4)))) /
+      4 <
+    ((∑' (k : ℤ), Real.exp (-(5 / 2 + 4 * ↑k) ^ 2 / 4) - ∑' (k : ℤ), Real.exp (-(1 + 4 * ↑k) ^ 2 / 4) +
+            ∑' (k : ℤ), Real.exp (-(1 / 2 + 4 * ↑k) ^ 2 / 4) -
+          ∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) -
+        ((∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) -
+                  ∑' (k : ℤ), Real.exp (-(-(3 / 2) + 4 * ↑k) ^ 2 / 4) +
+                ∑' (k : ℤ), Real.exp (-(-2 + 4 * ↑k) ^ 2 / 4) -
+              ∑' (k : ℤ), Real.exp (-(-(5 / 2) + 4 * ↑k) ^ 2 / 4) -
+            ((∑' (k : ℤ), Real.exp (-(3 / 2 + 4 * ↑k) ^ 2 / 4) -
+                  ∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) +
+                ∑' (k : ℤ), Real.exp (-(-(1 / 2) + 4 * ↑k) ^ 2 / 4) -
+              ∑' (k : ℤ), Real.exp (-(-1 + 4 * ↑k) ^ 2 / 4)) +
+          ((∑' (k : ℤ), Real.exp (-(2 + 4 * ↑k) ^ 2 / 4) - ∑' (k : ℤ), Real.exp (-(1 / 2 + 4 * ↑k) ^ 2 / 4) +
+              ∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) -
+            ∑' (k : ℤ), Real.exp (-(-(1 / 2) + 4 * ↑k) ^ 2 / 4)))) /
+      4
+/home/user/alternating-particle-chains/verification/independent/lean_audit/Negative.lean:82:21: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a ^ ?n * ?b ^ ?n
+in the target expression
+  0 < (-1) ^ (n + 1) * (-1 / 4) ^ n * Real.exp (-1 / 4 * s)
+
+case refine_2
+n : ℕ
+s : ℝ
+x✝ : 0 ≤ s
+⊢ 0 < (-1) ^ (n + 1) * (-1 / 4) ^ n * Real.exp (-1 / 4 * s)
+/home/user/alternating-particle-chains/verification/independent/lean_audit/Negative.lean:87:2: error: linarith failed to find a contradiction
+case h
+a✝ : cellEnergy 1 3 ≤ cellEnergy 1 3
+⊢ False
+failed
+[measure] {"label": "lean_negative_tests_must_fail", "agent": "run_all", "cmd": "lake env lean /home/user/alternating-particle-chains/verification/independent/lean_audit/Negative.lean", "cwd": "/home/user/alternating-particle-chains/lean", "start_unix": 1795700182.191, "exit_code": 1, "wall_s": 4.906, "user_cpu_s": 4.25, "sys_cpu_s": 0.631, "cpu_s": 4.881, "avg_cores": 0.995, "peak_cores_sampled": 1.398, "peak_tree_rss_MiB": 4026.0, "peak_tree_pss_MiB": 3379.5, "max_single_proc_rss_MiB": 3254.7, "peak_processes": 2, "machine_cores": 4}

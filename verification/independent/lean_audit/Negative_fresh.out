@@ -1,0 +1,93 @@
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lean_audit/Negative.lean:31:2: error: linarith failed to find a contradiction
+case h
+a✝ : cellEnergy (3 / 2) (5 / 2) ≤ cellEnergy 1 3
+⊢ False
+failed
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lean_audit/Negative.lean:34:53: error: unsolved goals
+case h.e'_3
+⊢ kernelWithoutSelf 3 - kernelWithoutSelf 2 + kernelWithoutSelf 1 - kernelWithoutSelf 0 -
+      (kernelWithoutSelf 0 - kernelWithoutSelf (-1) + kernelWithoutSelf (-2) - kernelWithoutSelf (-3) -
+          (kernelWithoutSelf 1 - kernelWithoutSelf 0 + kernelWithoutSelf (-1) - kernelWithoutSelf (-2)) +
+        (kernelWithoutSelf 2 - kernelWithoutSelf 1 + kernelWithoutSelf 0 - kernelWithoutSelf (-1))) =
+    kernelWithoutSelf (5 / 2) - kernelWithoutSelf 1 + kernelWithoutSelf (1 / 2) - kernelWithoutSelf 0 -
+      (kernelWithoutSelf 0 - kernelWithoutSelf (-(3 / 2)) + kernelWithoutSelf (-2) - kernelWithoutSelf (-(5 / 2)) -
+          (kernelWithoutSelf (3 / 2) - kernelWithoutSelf 0 + kernelWithoutSelf (-(1 / 2)) - kernelWithoutSelf (-1)) +
+        (kernelWithoutSelf 2 - kernelWithoutSelf (1 / 2) + kernelWithoutSelf 0 - kernelWithoutSelf (-(1 / 2))))
+
+case h.e'_4
+⊢ kernelWithoutSelf (5 / 2) - kernelWithoutSelf 1 + kernelWithoutSelf (1 / 2) - kernelWithoutSelf 0 -
+      (kernelWithoutSelf 0 - kernelWithoutSelf (-(3 / 2)) + kernelWithoutSelf (-2) - kernelWithoutSelf (-(5 / 2)) -
+          (kernelWithoutSelf (3 / 2) - kernelWithoutSelf 0 + kernelWithoutSelf (-(1 / 2)) - kernelWithoutSelf (-1)) +
+        (kernelWithoutSelf 2 - kernelWithoutSelf (1 / 2) + kernelWithoutSelf 0 - kernelWithoutSelf (-(1 / 2)))) =
+    kernelWithoutSelf 3 - kernelWithoutSelf 2 + kernelWithoutSelf 1 - kernelWithoutSelf 0 -
+      (kernelWithoutSelf 0 - kernelWithoutSelf (-1) + kernelWithoutSelf (-2) - kernelWithoutSelf (-3) -
+          (kernelWithoutSelf 1 - kernelWithoutSelf 0 + kernelWithoutSelf (-1) - kernelWithoutSelf (-2)) +
+        (kernelWithoutSelf 2 - kernelWithoutSelf 1 + kernelWithoutSelf 0 - kernelWithoutSelf (-1)))
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lean_audit/Negative.lean:40:2: error: linarith failed to find a contradiction
+case h
+a✝ : gaussianEnergy uniform - 1 ≤ gaussianEnergy shifted
+⊢ False
+failed
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lean_audit/Negative.lean:50:2: error: linarith failed to find a contradiction
+case h
+h0 : 0 ≤ weight
+h1 : weight < 1
+a✝ : energy shifted weight ≤ energy uniform weight
+⊢ False
+failed
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lean_audit/Negative.lean:60:2: error: linarith failed to find a contradiction
+case h
+h0 : 0 ≤ weight
+h1 : weight < 1
+a✝ : energy uniform weight - energy shifted weight ≤ 1 / 10
+⊢ False
+failed
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lean_audit/Negative.lean:64:2: error: linarith failed to find a contradiction
+⊢ False
+failed
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lean_audit/Negative.lean:68:53: error: unsolved goals
+⊢ ((∑' (k : ℤ), Real.exp (-(3 + 4 * ↑k) ^ 2 / 4) - ∑' (k : ℤ), Real.exp (-(2 + 4 * ↑k) ^ 2 / 4) +
+            ∑' (k : ℤ), Real.exp (-(1 + 4 * ↑k) ^ 2 / 4) -
+          ∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) -
+        ((∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) -
+                  ∑' (k : ℤ), Real.exp (-(-1 + 4 * ↑k) ^ 2 / 4) +
+                ∑' (k : ℤ), Real.exp (-(-2 + 4 * ↑k) ^ 2 / 4) -
+              ∑' (k : ℤ), Real.exp (-(-3 + 4 * ↑k) ^ 2 / 4) -
+            ((∑' (k : ℤ), Real.exp (-(1 + 4 * ↑k) ^ 2 / 4) -
+                  ∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) +
+                ∑' (k : ℤ), Real.exp (-(-1 + 4 * ↑k) ^ 2 / 4) -
+              ∑' (k : ℤ), Real.exp (-(-2 + 4 * ↑k) ^ 2 / 4)) +
+          ((∑' (k : ℤ), Real.exp (-(2 + 4 * ↑k) ^ 2 / 4) - ∑' (k : ℤ), Real.exp (-(1 + 4 * ↑k) ^ 2 / 4) +
+              ∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) -
+            ∑' (k : ℤ), Real.exp (-(-1 + 4 * ↑k) ^ 2 / 4)))) /
+      4 <
+    ((∑' (k : ℤ), Real.exp (-(5 / 2 + 4 * ↑k) ^ 2 / 4) - ∑' (k : ℤ), Real.exp (-(1 + 4 * ↑k) ^ 2 / 4) +
+            ∑' (k : ℤ), Real.exp (-(1 / 2 + 4 * ↑k) ^ 2 / 4) -
+          ∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) -
+        ((∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) -
+                  ∑' (k : ℤ), Real.exp (-(-(3 / 2) + 4 * ↑k) ^ 2 / 4) +
+                ∑' (k : ℤ), Real.exp (-(-2 + 4 * ↑k) ^ 2 / 4) -
+              ∑' (k : ℤ), Real.exp (-(-(5 / 2) + 4 * ↑k) ^ 2 / 4) -
+            ((∑' (k : ℤ), Real.exp (-(3 / 2 + 4 * ↑k) ^ 2 / 4) -
+                  ∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) +
+                ∑' (k : ℤ), Real.exp (-(-(1 / 2) + 4 * ↑k) ^ 2 / 4) -
+              ∑' (k : ℤ), Real.exp (-(-1 + 4 * ↑k) ^ 2 / 4)) +
+          ((∑' (k : ℤ), Real.exp (-(2 + 4 * ↑k) ^ 2 / 4) - ∑' (k : ℤ), Real.exp (-(1 / 2 + 4 * ↑k) ^ 2 / 4) +
+              ∑' (k : ℤ), if k = 0 then 0 else Real.exp (-(4 * ↑k) ^ 2 / 4)) -
+            ∑' (k : ℤ), Real.exp (-(-(1 / 2) + 4 * ↑k) ^ 2 / 4)))) /
+      4
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lean_audit/Negative.lean:82:21: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ?a ^ ?n * ?b ^ ?n
+in the target expression
+  0 < (-1) ^ (n + 1) * (-1 / 4) ^ n * Real.exp (-1 / 4 * s)
+
+case refine_2
+n : ℕ
+s : ℝ
+x✝ : 0 ≤ s
+⊢ 0 < (-1) ^ (n + 1) * (-1 / 4) ^ n * Real.exp (-1 / 4 * s)
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lean_audit/Negative.lean:87:2: error: linarith failed to find a contradiction
+case h
+a✝ : cellEnergy 1 3 ≤ cellEnergy 1 3
+⊢ False
+failed

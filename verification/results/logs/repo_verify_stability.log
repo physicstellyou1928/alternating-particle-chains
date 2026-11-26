@@ -1,0 +1,9 @@
+Exact gap identity verified on a nonuniform rational cell
+D: (1.08182608, 1.08182609), certified signs
+insertion: (2.47416700, 2.47416702), certified signs
+Analytic tail and derivative estimates verified by rational arithmetic
+N=16, b=1.05, mode=1: Hessian -0.00979660, difference -0.00979660
+N=12, b=1.5, mode=3: Hessian 2.35058050, difference 2.35058034
+N=6, b=1.5, mode=3: Hessian 10.71110317, difference 10.71110188
+Uniform 0.441305557786, competitor 0.391612365072, certified gain > 0.04969
+[measure] {"label": "repo_verify_stability", "agent": "run_all", "cmd": "python3 code/verify_stability.py", "cwd": "/home/user/alternating-particle-chains", "start_unix": 1795700187.271, "exit_code": 0, "wall_s": 0.102, "user_cpu_s": 0.042, "sys_cpu_s": 0.004, "cpu_s": 0.046, "avg_cores": 0.451, "peak_cores_sampled": 0.0, "peak_tree_rss_MiB": 5.6, "peak_tree_pss_MiB": 2.1, "max_single_proc_rss_MiB": 15.5, "peak_processes": 1, "machine_cores": 4}

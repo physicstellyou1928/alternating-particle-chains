@@ -1,0 +1,63 @@
+Uniform cells: Hurwitz-sum energy vs 2 ell^-p eta(p)
+  p=0.1   eta(p)=0.522270282464571  2eta=1.04454056492914  max rel err 2.01e-30
+  p=0.3   eta(p)=0.564901591447546  2eta=1.12980318289509  max rel err 7.3e-31
+  p=0.5   eta(p)=0.60489864342163  2eta=1.20979728684326  max rel err 5.71e-30
+  p=0.65  eta(p)=0.633134090793408  2eta=1.26626818158682  max rel err 4.36e-30
+  p=1     eta(p)=0.693147180559945  2eta=1.38629436111989  max rel err 2.56e-30
+  p=2     eta(p)=0.822467033424113  2eta=1.64493406684823  max rel err 3.27e-30
+  p=6     eta(p)=0.985551091297435  2eta=1.97110218259487  max rel err 1.5e-30
+
+Random cells: (H) vs (F) vs (Lp) vs (D)
+  p=0.1   N= 8 clustered_pairs_odd  E_H=        2.73989441047576  relF=1.8e-13  relLaplace=1.2e-30  relDirect=6.7e-13
+  p=0.1   N= 2 clustered_pairs_odd  E_H=       1.087220630594852  relF=8.6e-15  relLaplace=0.0  relDirect=1.6e-13
+  p=0.1   N= 8 one_big_gap          E_H=       3.165201408893624  relF=1.3e-12  relLaplace=0.0  relDirect=2.8e-14
+  p=0.1   N= 4 two_scale            E_H=       4.022456466897578  relF=3.9e-12  relLaplace=2.0e-31  relDirect=3.2e-13
+  p=0.1   N= 4 tiny_gap             E_H=       10.64745495562232  relF=3.3e-07  relLaplace=1.5e-31  relDirect=1.1e-12
+  p=0.1   N= 2 lognormal            E_H=        1.42686559729914  relF=1.1e-15  relLaplace=0.0  relDirect=5.7e-13
+  p=0.3   N= 2 one_big_gap          E_H=       2.630844805355705  relF=1.2e-15  relLaplace=1.5e-31  relDirect=1.2e-13
+  p=0.3   N= 6 period_doubling      E_H=       1.129804292148678  relF=5.9e-16  relLaplace=3.5e-31  relDirect=1.6e-13
+  p=0.3   N= 8 clustered_pairs_odd  E_H=       1.908522895930798  relF=6.4e-15  relLaplace=4.1e-31  relDirect=2.3e-14
+  p=0.3   N= 4 clustered_pairs_odd  E_H=       7.175350059678516  relF=7.1e-15  relLaplace=1.1e-31  relDirect=3.7e-14
+  p=0.3   N= 6 lognormal            E_H=       2.261470496418775  relF=5.9e-16  relLaplace=3.5e-31  relDirect=1.1e-14
+  p=0.3   N= 6 near_uniform         E_H=        1.12980337100059  relF=3.9e-15  relLaplace=1.7e-31  relDirect=1.5e-13
+  p=0.5   N= 8 tiny_gap             E_H=        277.168432593438  relF=7.8e-11  relLaplace=0.0  relDirect=2.1e-16
+  p=0.5   N= 4 tiny_gap             E_H=       32.72145100209467  relF=7.5e-14  relLaplace=1.9e-31  relDirect=5.6e-15
+  p=0.5   N= 4 two_scale            E_H=       1350.565478620296  relF=2.6e-11  relLaplace=0.0  relDirect=1.3e-14
+  p=0.5   N= 6 dirichlet            E_H=       1.212232875737474  relF=3.7e-16  relLaplace=4.9e-31  relDirect=7.8e-14
+  p=0.5   N= 4 tiny_gap             E_H=        18.3826865993012  relF=3.4e-14  relLaplace=0.0  relDirect=4.3e-14
+  p=0.5   N= 6 one_big_gap          E_H=       311.0633283332405  relF=4.8e-12  relLaplace=4.9e-31  relDirect=6.0e-14
+  p=0.65  N= 6 clustered_pairs_odd  E_H=       27593.25204840388  relF=1.7e-10  relLaplace=0.0  relDirect=9.2e-16
+  p=0.65  N= 4 clustered_pairs_odd  E_H=       1.796968845187397  relF=1.2e-16  relLaplace=1.1e-31  relDirect=2.6e-15
+  p=0.65  N= 6 one_big_gap          E_H=       2666170.248877848  relF=5.0e-07  relLaplace=3.1e-31  relDirect=5.2e-16
+  p=0.65  N= 6 dirichlet            E_H=       1.319751145587543  relF=5.0e-16  relLaplace=3.0e-31  relDirect=2.3e-14
+  p=0.65  N= 8 near_uniform         E_H=       1.267503767228884  relF=1.2e-15  relLaplace=7.8e-31  relDirect=3.0e-14
+  p=0.65  N= 6 tiny_gap             E_H=       168677.0870821973  relF=3.6e-08  relLaplace=3.1e-31  relDirect=4.6e-14
+  p=1     N= 2 near_uniform         E_H=       1.386294361290085  relF=8.0e-16  relLaplace=0.0  relDirect=9.0e-15
+  p=1     N= 4 one_big_gap          E_H=       67447.13220807737  relF=5.4e-12  relLaplace=1.9e-31  relDirect=1.4e-14
+  p=1     N= 2 near_uniform         E_H=       1.386294377098149  relF=6.4e-16  relLaplace=0.0  relDirect=4.6e-15
+  p=1     N= 4 period_doubling      E_H=       1.396686735344995  relF=4.8e-16  relLaplace=1.4e-31  relDirect=2.1e-14
+  p=1     N= 2 two_scale            E_H=       1.388783700367228  relF=1.3e-15  relLaplace=0.0  relDirect=1.3e-14
+  p=1     N= 4 dirichlet            E_H=       1.490501256054311  relF=1.5e-16  relLaplace=0.0  relDirect=9.1e-15
+  p=2     N= 4 near_uniform         E_H=       1.644949259204835  relF=1.3e-16  relLaplace=1.2e-31  relDirect=7.8e-15
+  p=2     N= 2 near_uniform         E_H=       1.644934066848261  relF=4.0e-16  relLaplace=1.2e-31  relDirect=1.9e-14
+  p=2     N= 8 dirichlet            E_H=       1.878326254022143  relF=0.0e+00  relLaplace=5.2e-31  relDirect=8.3e-16
+  p=2     N= 6 lognormal            E_H=       6.560908440433999  relF=8.1e-16  relLaplace=1.2e-31  relDirect=1.5e-14
+  p=2     N= 4 lognormal            E_H=       1529656331446.701  relF=7.7e-10  relLaplace=4.3e-31  relDirect=1.6e-16
+  p=2     N= 8 dirichlet            E_H=        2.32007716476526  relF=1.9e-16  relLaplace=3.4e-31  relDirect=2.5e-15
+  p=6     N= 4 dirichlet            E_H=       1359.767280651425  relF=1.7e-15  relLaplace=7.4e-31  relDirect=0.0e+00
+  p=6     N= 8 clustered_pairs      E_H=       994322114889484.5  relF=2.5e-13  relLaplace=6.7e-31  relDirect=0.0e+00
+  p=6     N= 4 dirichlet            E_H=       2.622253782080434  relF=3.4e-16  relLaplace=0.0  relDirect=5.1e-16
+  p=6     N= 8 clustered_pairs_odd  E_H=   3.977760904875194e+48  relF=3.3e-08  relLaplace=4.3e-31  relDirect=1.6e-16
+  p=6     N= 4 period_doubling      E_H=       1.971107762516872  relF=5.6e-16  relLaplace=1.0e-31  relDirect=0.0e+00
+  p=6     N= 4 dirichlet            E_H=       10.33424571797985  relF=1.0e-15  relLaplace=3.1e-31  relDirect=3.4e-16
+
+max relative discrepancies per p:
+  p=0.1  : |F-H|/H=3.26e-07  |Lp-H|/H=1.15e-30  |D-H|/H=1.14e-12
+  p=0.3  : |F-H|/H=7.06e-15  |Lp-H|/H=4.13e-31  |D-H|/H=1.62e-13
+  p=0.5  : |F-H|/H=7.83e-11  |Lp-H|/H=4.88e-31  |D-H|/H=7.82e-14
+  p=0.65 : |F-H|/H=4.95e-07  |Lp-H|/H=7.78e-31  |D-H|/H=4.56e-14
+  p=1    : |F-H|/H=5.36e-12  |Lp-H|/H=1.92e-31  |D-H|/H=2.13e-14
+  p=2    : |F-H|/H=7.68e-10  |Lp-H|/H=5.25e-31  |D-H|/H=1.86e-14
+  p=6    : |F-H|/H=3.32e-08  |Lp-H|/H=7.43e-31  |D-H|/H=5.08e-16
+time 44.1s
+[measure] {"label": "Riesz energy cross-validation: Hurwitz vs EM-float vs Laplace mixture vs direct sums (final)", "agent": "audit_riesz", "cmd": "python3 /tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_riesz/s4_riesz_validate.py", "cwd": "/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_riesz", "start_unix": 1795695285.87, "exit_code": 0, "wall_s": 44.272, "user_cpu_s": 43.726, "sys_cpu_s": 0.486, "cpu_s": 44.212, "avg_cores": 0.999, "peak_cores_sampled": 2.171, "peak_tree_rss_MiB": 75.6, "peak_tree_pss_MiB": 63.1, "max_single_proc_rss_MiB": 75.4, "peak_processes": 1, "machine_cores": 4}

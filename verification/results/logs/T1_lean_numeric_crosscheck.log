@@ -1,0 +1,27 @@
+E(U) = [0.99963329215772779928 +/- 3.19e-21]
+E(X) = [0.92475187282218580583 +/- 1.09e-21]
+E(U)-E(X) = [0.074881419335541993448 +/- 9.89e-23]
+claimed E(U)=0.999633292158, E(X)=0.924751872822
+  |E(U)-claim| < [2.7220072318155105385678828596369507959739605668936278031441e-13 +/- 2.39e-72]
+  |E(X)-claim| < [1.8580582891710588069039183831760235239287956666125381596150e-13 +/- 2.61e-72]
+certified E(X) < E(U): True
+certified E(U)-E(X) > 1/36: True
+certified E(U)-E(X) > 1/20: True  (true but NOT what Lean proves)
+certified E(U)-E(X) < 1/10: True  (so 'gap > 1/10' is FALSE -> negative test)
+pairShell == expectedUniform: True  expectedShifted: True  brute image count == pairShell(n mod 8) for n=1..29: True
+shellCoeff (X - U) = [0, -4, 10, -4, -4, -4, 10, -4]  Lean: [0,-4,10,-4,-4,-4,10,-4]
+Lean `energy uniform weight` = [0.99963329215772779928 +/- 3.19e-21]  (should equal E(U))
+Lean `energy shifted weight` = [0.92475187282218580583 +/- 1.09e-21]  (should equal E(X))
+sum_n shellCoeff q^{n^2} = [0.29952567734216797379 +/- 1.61e-21]  Lean proves > 1/9 = [0.1111111111 +/- 1.12e-11]
+Fourier spatialEnergy(1)   = [0.99963329215772779928 +/- 3.19e-21]
+Fourier spatialEnergy(1/2) = [0.92475187282218580583 +/- 1.09e-21]
+  |spatialEnergy(1)-E(U)| < [2.0426508494209958332877445834422580301048397688081249996935e-58 +/- 4.63e-117]  |spatialEnergy(1/2)-E(X)| < [2.1055950956003726721744291890672242148317442033724912979421e-58 +/- 1.69e-117]
+first modes: weight(pi/2,1) = [+/- 5.73e-120]  weight(pi/4,1) = [2.000000000 +/- 3e-14]
+q_F = exp(-pi^2/4) = [0.0848049724711138 +/- 2.28e-17] <= 1/4: True
+480/512 <= e^{-1/16} <= 481/512: True True  e^{-1/16} = [0.939413062813 +/- 4.76e-13]
+5(a^4+a^36)-2(b+b^9+b^16+b^25+b^49) = 0.08351027519611977 > 1/12: True
+(481/512)^81 < 1/144: True 0.006351617655432766
+(481/512)^19 < 1/2: True 0.305229983048195
+head 8 terms = [0.308170723329100 +/- 3.56e-16]  2*headPoly(w) = [0.308170723329100 +/- 3.56e-16]
+(n+9)^2 >= 81+19n for n<10^5: True
+[measure] {"label": "T1_lean_numeric_crosscheck", "agent": "run_all", "cmd": "python3 numeric_crosscheck.py", "cwd": "/home/user/alternating-particle-chains/verification/independent/lean_audit", "start_unix": 1795700194.842, "exit_code": 0, "wall_s": 0.102, "user_cpu_s": 0.041, "sys_cpu_s": 0.004, "cpu_s": 0.045, "avg_cores": 0.442, "peak_cores_sampled": 0.0, "peak_tree_rss_MiB": 5.5, "peak_tree_pss_MiB": 2.1, "max_single_proc_rss_MiB": 26.7, "peak_processes": 1, "machine_cores": 4}

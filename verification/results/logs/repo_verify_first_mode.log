@@ -1,0 +1,11 @@
+delta    acoustic gap    gap/sqrt(2 delta)   finite gaps (N=4,16,128)
+0.1        0.60696871         1.3572233 0.49966891 0.60072862 0.60687164
+0.03       0.30195384         1.2327214 0.24995865 0.29894237 0.30190701
+0.01       0.16063676         1.1358734 0.13332533 0.15905629 0.16061218
+0.003      0.08308792         1.0726605 0.06906277 0.08227655 0.08307530
+0.001      0.04655057         1.0409023 0.03872025 0.04609762 0.04654352
+0.0001     0.01431819         1.0124490 0.01191728 0.01417932 0.01431603
+N=512, delta=0.01, first negative sampled gap=0.1571536, j=1
+N=512, delta=0.001, first negative sampled gap=0.0455155, j=1
+N=512, delta=0.0001, first negative sampled gap=0.0138189, j=1
+[measure] {"label": "repo_verify_first_mode", "agent": "run_all", "cmd": "python3 notes/first-instability/verify_first_mode.py", "cwd": "/home/user/alternating-particle-chains", "start_unix": 1795700188.302, "exit_code": 0, "wall_s": 1.221, "user_cpu_s": 1.107, "sys_cpu_s": 0.016, "cpu_s": 1.123, "avg_cores": 0.92, "peak_cores_sampled": 1.086, "peak_tree_rss_MiB": 29.6, "peak_tree_pss_MiB": 23.5, "max_single_proc_rss_MiB": 29.6, "peak_processes": 1, "machine_cores": 4}

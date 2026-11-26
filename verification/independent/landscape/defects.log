@@ -1,0 +1,23 @@
+N=64 b=2.4 best_delta=+0.000e+00 Eins-EU=+5.707e-05 nonU=5.7074097543297064e-05 (from ins, zeros=1) sep=None ndist=108 t=5s
+N=64 b=2.45 best_delta=-1.110e-16 Eins-EU=+1.103e-03 nonU=0.0011029526364531028 (from window8, zeros=1) sep=None ndist=107 t=5s
+N=64 b=2.47 best_delta=-1.110e-16 Eins-EU=+1.514e-03 nonU=0.0015142020742829887 (from ins, zeros=1) sep=None ndist=105 t=5s
+N=64 b=2.4742 best_delta=-1.110e-16 Eins-EU=+1.600e-03 nonU=0.0016000457927461964 (from ins, zeros=1) sep=None ndist=107 t=6s
+N=64 b=2.48 best_delta=-1.110e-16 Eins-EU=+1.718e-03 nonU=0.0017182953218622954 (from ins, zeros=1) sep=None ndist=107 t=5s
+N=64 b=2.5 best_delta=-2.220e-16 Eins-EU=+2.123e-03 nonU=0.0021234093706771207 (from ins, zeros=1) sep=None ndist=108 t=6s
+N=64 b=2.6 best_delta=-1.110e-16 Eins-EU=+4.087e-03 nonU=0.004087212644134142 (from ins, zeros=1) sep=None ndist=107 t=5s
+N=64 b=2.8 best_delta=-1.110e-16 Eins-EU=+7.706e-03 nonU=0.007706022784543687 (from ins+noise, zeros=1) sep=None ndist=104 t=5s
+N=64 b=3.0 best_delta=-1.110e-16 Eins-EU=+1.092e-02 nonU=0.010922921469455282 (from ins+noise, zeros=1) sep=None ndist=103 t=6s
+N=64 b=3.5 best_delta=-1.110e-16 Eins-EU=+1.737e-02 nonU=0.017368016756629467 (from ins, zeros=1) sep=None ndist=97 t=5s
+N=64 b=4.0 best_delta=-2.220e-16 Eins-EU=+2.192e-02 nonU=0.021919968719860794 (from ins, zeros=1) sep=None ndist=90 t=6s
+N=128 b=2.4 best_delta=-3.748e-04 Eins-EU=-3.748e-04 nonU=-0.0003748213074155071 (from ins+noise, zeros=1) sep=None ndist=109 t=24s
+N=128 b=2.45 best_delta=+0.000e+00 Eins-EU=+1.495e-04 nonU=0.00014954409096046284 (from ins, zeros=1) sep=None ndist=109 t=26s
+N=128 b=2.47 best_delta=-1.110e-16 Eins-EU=+3.559e-04 nonU=0.000355887456016557 (from ins, zeros=1) sep=None ndist=112 t=21s
+N=128 b=2.4742 best_delta=-1.110e-16 Eins-EU=+3.990e-04 nonU=0.0003989705545505151 (from ins, zeros=1) sep=None ndist=111 t=28s
+N=128 b=2.48 best_delta=+0.000e+00 Eins-EU=+4.583e-04 nonU=0.00045832377615806497 (from ins, zeros=1) sep=None ndist=109 t=22s
+N=128 b=2.5 best_delta=-1.110e-16 Eins-EU=+6.617e-04 nonU=0.0006617192671498628 (from ins, zeros=1) sep=None ndist=112 t=24s
+N=128 b=2.6 best_delta=-2.220e-16 Eins-EU=+1.649e-03 nonU=0.001648911828880717 (from ins, zeros=1) sep=None ndist=105 t=23s
+N=128 b=2.8 best_delta=+1.110e-16 Eins-EU=+3.473e-03 nonU=0.00347347179601587 (from window6, zeros=1) sep=None ndist=109 t=23s
+N=128 b=3.0 best_delta=+0.000e+00 Eins-EU=+5.102e-03 nonU=0.00510154084122294 (from ins+noise, zeros=1) sep=None ndist=104 t=25s
+N=128 b=3.5 best_delta=+0.000e+00 Eins-EU=+8.383e-03 nonU=0.008383138537675583 (from ins, zeros=1) sep=None ndist=98 t=27s
+N=128 b=4.0 best_delta=-1.110e-16 Eins-EU=+1.072e-02 nonU=0.010720627694253526 (from ins, zeros=1) sep=None ndist=92 t=26s
+[measure] {"label": "landscape: large-N defect-start local relaxations near/above b_d, N=64,128", "agent": "landscape", "cmd": "python3 defects.py defects.json 64 128", "cwd": "/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/landscape", "start_unix": 1795695743.166, "exit_code": 0, "wall_s": 325.272, "user_cpu_s": 318.839, "sys_cpu_s": 0.626, "cpu_s": 319.466, "avg_cores": 0.982, "peak_cores_sampled": 1.086, "peak_tree_rss_MiB": 81.8, "peak_tree_pss_MiB": 57.0, "max_single_proc_rss_MiB": 81.5, "peak_processes": 1, "machine_cores": 4}

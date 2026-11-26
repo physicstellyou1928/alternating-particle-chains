@@ -1,0 +1,76 @@
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lean_audit/NegativeE.lean:14:2: error: linarith failed to find a contradiction
+case h
+a✝ : E X ≤ E U
+⊢ False
+failed
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lean_audit/NegativeE.lean:18:2: error: linarith failed to find a contradiction
+case h
+a✝ : E U - 1 ≤ E X
+⊢ False
+failed
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lean_audit/NegativeE.lean:22:2: error: linarith failed to find a contradiction
+case h1.h
+a✝ : E X < E U
+⊢ False
+failed
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lean_audit/NegativeE.lean:25:23: error: unsolved goals
+⊢ (∑ x,
+      ∑' (J : ℤ),
+        if J = ↑↑x then 0
+        else
+          if 2 ∣ J then
+            if 2 ∣ ↑↑x then
+              Real.exp
+                (-(![0, 3 / 2, 2, 5 / 2] ⟨(↑↑x % 4).toNat, ⋯⟩ + 4 * ↑(↑↑x / 4) -
+                        (![0, 3 / 2, 2, 5 / 2] ⟨(J % 4).toNat, ⋯⟩ + 4 * ↑(J / 4))) ^
+                      2 /
+                  4)
+            else
+              -Real.exp
+                  (-(![0, 3 / 2, 2, 5 / 2] ⟨(↑↑x % 4).toNat, ⋯⟩ + 4 * ↑(↑↑x / 4) -
+                          (![0, 3 / 2, 2, 5 / 2] ⟨(J % 4).toNat, ⋯⟩ + 4 * ↑(J / 4))) ^
+                        2 /
+                    4)
+          else
+            -if 2 ∣ ↑↑x then
+                Real.exp
+                  (-(![0, 3 / 2, 2, 5 / 2] ⟨(↑↑x % 4).toNat, ⋯⟩ + 4 * ↑(↑↑x / 4) -
+                          (![0, 3 / 2, 2, 5 / 2] ⟨(J % 4).toNat, ⋯⟩ + 4 * ↑(J / 4))) ^
+                        2 /
+                    4)
+              else
+                -Real.exp
+                    (-(![0, 3 / 2, 2, 5 / 2] ⟨(↑↑x % 4).toNat, ⋯⟩ + 4 * ↑(↑↑x / 4) -
+                            (![0, 3 / 2, 2, 5 / 2] ⟨(J % 4).toNat, ⋯⟩ + 4 * ↑(J / 4))) ^
+                          2 /
+                      4)) <
+    ∑ x,
+      ∑' (J : ℤ),
+        if J = ↑↑x then 0
+        else
+          if 2 ∣ J then
+            if 2 ∣ ↑↑x then
+              Real.exp
+                (-(![0, 1, 2, 3] ⟨(↑↑x % 4).toNat, ⋯⟩ + 4 * ↑(↑↑x / 4) -
+                        (![0, 1, 2, 3] ⟨(J % 4).toNat, ⋯⟩ + 4 * ↑(J / 4))) ^
+                      2 /
+                  4)
+            else
+              -Real.exp
+                  (-(![0, 1, 2, 3] ⟨(↑↑x % 4).toNat, ⋯⟩ + 4 * ↑(↑↑x / 4) -
+                          (![0, 1, 2, 3] ⟨(J % 4).toNat, ⋯⟩ + 4 * ↑(J / 4))) ^
+                        2 /
+                    4)
+          else
+            -if 2 ∣ ↑↑x then
+                Real.exp
+                  (-(![0, 1, 2, 3] ⟨(↑↑x % 4).toNat, ⋯⟩ + 4 * ↑(↑↑x / 4) -
+                          (![0, 1, 2, 3] ⟨(J % 4).toNat, ⋯⟩ + 4 * ↑(J / 4))) ^
+                        2 /
+                    4)
+              else
+                -Real.exp
+                    (-(![0, 1, 2, 3] ⟨(↑↑x % 4).toNat, ⋯⟩ + 4 * ↑(↑↑x / 4) -
+                            (![0, 1, 2, 3] ⟨(J % 4).toNat, ⋯⟩ + 4 * ↑(J / 4))) ^
+                          2 /
+                      4)

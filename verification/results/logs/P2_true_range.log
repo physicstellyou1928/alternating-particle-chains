@@ -1,0 +1,12 @@
+q= 0.250: min_s (R(Y_s)-R(U))/s^2 =  1.875034e+00 at s=0.999999
+q= 0.400: min_s (R(Y_s)-R(U))/s^2 =  2.382902e+00 at s=0.999999
+q= 0.500: min_s (R(Y_s)-R(U))/s^2 =  3.468458e-01 at s=0.000001
+q= 0.505: min_s (R(Y_s)-R(U))/s^2 =  7.730126e-02 at s=0.000001
+q= 0.506: min_s (R(Y_s)-R(U))/s^2 =  2.226587e-02 at s=0.000001
+q= 0.507: min_s (R(Y_s)-R(U))/s^2 = -3.314603e-02 at s=0.000001
+q= 0.510: min_s (R(Y_s)-R(U))/s^2 = -2.016448e-01 at s=0.000001
+q= 0.550: min_s (R(Y_s)-R(U))/s^2 = -2.775423e+00 at s=0.000001
+q_P2 ~ 0.506402642260  (a_P2 = pi^2/(16 ln(1/q)) ~ 0.906568564595); minimiser s at q_P2: 1.203e-06
+paper's proof inequality 2pi^2 q^3 < 1-4q^2 holds for q < 0.313341029433 (a < 0.531555254765)
+Theorem's inequality 8q^3+q^4<1 holds for q < 0.490186031419 (a < 0.865183685257)
+[measure] {"label": "P2_true_range", "agent": "run_all", "cmd": "python3 part5_P2_range.py", "cwd": "/home/user/alternating-particle-chains/verification/independent/rigorous_numerics", "start_unix": 1795700192.306, "exit_code": 0, "wall_s": 0.512, "user_cpu_s": 0.458, "sys_cpu_s": 0.016, "cpu_s": 0.474, "avg_cores": 0.926, "peak_cores_sampled": 1.07, "peak_tree_rss_MiB": 73.0, "peak_tree_pss_MiB": 66.7, "max_single_proc_rss_MiB": 73.1, "peak_processes": 1, "machine_cores": 4}

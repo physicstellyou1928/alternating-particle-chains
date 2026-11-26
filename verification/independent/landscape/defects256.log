@@ -1,0 +1,6 @@
+N=256 b=2.47 best_delta=-1.110e-16 Eins-EU=+7.808e-05 nonU=7.808392234887052e-05 (from ins, zeros=1) sep=None ndist=108 t=114s
+N=256 b=2.4742 best_delta=-1.110e-16 Eins-EU=+9.966e-05 nonU=9.965657293398156e-05 (from ins, zeros=1) sep=None ndist=111 t=136s
+N=256 b=2.48 best_delta=+0.000e+00 Eins-EU=+1.294e-04 nonU=0.0001293776187665241 (from ins, zeros=1) sep=None ndist=109 t=111s
+N=256 b=2.5 best_delta=-1.110e-16 Eins-EU=+2.312e-04 nonU=0.00023124159199328087 (from ins, zeros=1) sep=None ndist=110 t=124s
+N=256 b=3.0 best_delta=+0.000e+00 Eins-EU=+2.460e-03 nonU=0.002460256622478174 (from window3, zeros=1) sep=None ndist=106 t=119s
+[measure] {"label": "landscape: large-N defect-start local relaxations near/above b_d, N=256", "agent": "landscape", "cmd": "python3 defects.py defects256.json 256 bs=2.47,2.4742,2.48,2.5,3.0", "cwd": "/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/landscape", "start_unix": 1795696102.844, "exit_code": 0, "wall_s": 604.99, "user_cpu_s": 595.106, "sys_cpu_s": 1.79, "cpu_s": 596.896, "avg_cores": 0.987, "peak_cores_sampled": 1.177, "peak_tree_rss_MiB": 96.0, "peak_tree_pss_MiB": 82.8, "max_single_proc_rss_MiB": 95.3, "peak_processes": 1, "machine_cores": 4}

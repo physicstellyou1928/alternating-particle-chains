@@ -1,0 +1,57 @@
+== |S_m(U)|^2 and |S_m(X)|^2 for m mod 8 (exact; e^{i pi m x/2} has period 8 in m since 2x in Z) ==
+m= -8  |S_m(U)|^2=0  |S_m(X)|^2=0
+m= -7  |S_m(U)|^2=0  |S_m(X)|^2=2
+m= -6  |S_m(U)|^2=16  |S_m(X)|^2=4
+m= -5  |S_m(U)|^2=0  |S_m(X)|^2=2
+m= -4  |S_m(U)|^2=0  |S_m(X)|^2=16
+m= -3  |S_m(U)|^2=0  |S_m(X)|^2=2
+m= -2  |S_m(U)|^2=16  |S_m(X)|^2=4
+m= -1  |S_m(U)|^2=0  |S_m(X)|^2=2
+m=  0  |S_m(U)|^2=0  |S_m(X)|^2=0
+m=  1  |S_m(U)|^2=0  |S_m(X)|^2=2
+m=  2  |S_m(U)|^2=16  |S_m(X)|^2=4
+m=  3  |S_m(U)|^2=0  |S_m(X)|^2=2
+m=  4  |S_m(U)|^2=0  |S_m(X)|^2=16
+m=  5  |S_m(U)|^2=0  |S_m(X)|^2=2
+m=  6  |S_m(U)|^2=16  |S_m(X)|^2=4
+m=  7  |S_m(U)|^2=0  |S_m(X)|^2=2
+m=  8  |S_m(U)|^2=0  |S_m(X)|^2=0
+claim |S_m(U)| = 4 (m=2 mod 4), 0 otherwise: True
+  S_m(U) = sum_{j=0}^3 w^j, w = e^{i pi (m+2)/2}; w^4 = 1
+claim |S_{+-1}(X)|^2 = 2: True  S_1(X) = sqrt(2)
+residue table r=0..7:  cX = [0, 2, 4, 2, 16, 2, 4, 2]  cU = [0, 0, 16, 0, 0, 0, 16, 0]  cX-cU = [0, 2, -12, 2, 16, 2, -12, 2]
+
+== Y_s structure factors (symbolic in s) ==
+S_1(Y_s) = 2*sin(pi*s/2)
+S_2(Y_s) = 2*cos(pi*s) + 2
+S_3(Y_s) = -2*sin(3*pi*s/2)
+S_6(Y_s) = 2*cos(3*pi*s) + 2
+S_{4k+2}(Y_s) = 2*cos(pi*s*(2*k + 1)) + 2  ; minus (2+2cos(pi m s/2)) = 0
+
+== q = exp(-pi^2/4) < 1/4 (Arb) ==
+q = [0.0848049724711137773021915226411 +/- 3.50e-33]   q < 1/4 certified: True
+  equivalently pi^2/4 > ln 4: True [2.4674011002723396547 +/- 8.63e-21] [1.3862943611198906188 +/- 3.45e-20]
+
+== 8q^3 + q^4 < 1 for all 0 < q <= 1/4 (symbolic) ==
+p(q) = 8q^3+q^4-1, p'(q) = 4*q**2*(q + 6)  (>0 on q>0 => p increasing)
+p(1/4) = -223/256  (<0)
+real roots of p: [-8.00195169623217, 0.490186031419500]
+number of roots of p in [0,1/4]: 0
+=> 32q^4/(1-q^4) < 4q on (0,1/4]  <=>  8q^3 < 1 - q^4: proved.
+
+== R(X) >= 4q > 32q^4/(1-q^4) >= R(U) at q = exp(-pi^2/4) (Arb, Fourier sums with tails) ==
+R(X)            = [0.3396336762815967344286453 +/- 4.86e-26]
+4q              = [0.3392198898844551092087661 +/- 9.44e-27]
+32q^4/(1-q^4)   = [0.001655227572165918618635134 +/- 1.16e-28]
+R(U)            = [0.001655141958521993796654883 +/- 1.08e-28]
+R(X) >= 4q: True | 4q > 32q^4/(1-q^4): True | 32q^4/(1-q^4) >= R(U): True
+R(U) via 32 sum q^{(4k+2)^2} (k<8; tail < q^{900}): [0.001655141958521993796654883 +/- 1.08e-28] True
+R(X) via residue table (m<60): [0.3396336762815967344286453 +/- 4.86e-26] True
+
+== Prop P2 ingredients ==
+2 pi^2 q^3 < 1 - 4 q^2 on (0,1/4]: LHS increasing, RHS decreasing; at q=1/4: [0.308425137534042 +/- 4.57e-16] < 0.75 : True
+m^2 <= 4^(m-1) for m>=2 (check m=2..60 and ratio argument): True
+16-(2+2cos t)^2 =  -4*(-sin(t)**2 + 2*cos(t) - 2)  = 4 sin^2(t/2)*(... <= 8) <= 32 sin^2(t/2) <= 8 t^2
+identity 16-(2+2cos t)^2 = 8 sin^2(t/2)(3+cos t): True
+sin(pi s/2) >= s on [0,1] (concavity; equality at 0 and 1).
+[measure] {"label": "Fourier-proof facts: sympy structure factors, poly ineqs, Arb R(X),R(U)", "agent": "rigorous_numerics", "cmd": "python3 /tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/rigorous_numerics/part2_fourier_facts.py", "cwd": "/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/rigorous_numerics", "start_unix": 1795692368.09, "exit_code": 0, "wall_s": 0.92, "user_cpu_s": 0.802, "sys_cpu_s": 0.052, "cpu_s": 0.854, "avg_cores": 0.929, "peak_cores_sampled": 1.077, "peak_tree_rss_MiB": 74.3, "peak_tree_pss_MiB": 68.2, "max_single_proc_rss_MiB": 74.4, "peak_processes": 1, "machine_cores": 4}

@@ -1,0 +1,17 @@
+N=8 b=2.475: min-E(U)=-1.110e-16, best non-U +1.0019e-01 (zeros=1), separated non-U endpoints=0 best=None, distinct=2213, t=19s
+N=8 b=2.6: min-E(U)=-2.220e-16, best non-U +1.1626e-01 (zeros=1), separated non-U endpoints=0 best=None, distinct=2212, t=20s
+N=8 b=3.0: min-E(U)=-1.110e-16, best non-U +1.5768e-01 (zeros=1), separated non-U endpoints=0 best=None, distinct=2112, t=19s
+N=8 b=3.6: min-E(U)=-1.110e-16, best non-U +1.9785e-01 (zeros=1), separated non-U endpoints=0 best=None, distinct=2030, t=23s
+N=12 b=2.475: min-E(U)=+0.000e+00, best non-U +4.5649e-02 (zeros=1), separated non-U endpoints=0 best=None, distinct=2416, t=30s
+N=12 b=2.6: min-E(U)=-3.331e-16, best non-U +5.7612e-02 (zeros=1), separated non-U endpoints=0 best=None, distinct=2405, t=30s
+N=12 b=3.0: min-E(U)=-2.220e-16, best non-U +8.9271e-02 (zeros=1), separated non-U endpoints=0 best=None, distinct=2296, t=32s
+N=12 b=3.6: min-E(U)=-3.331e-16, best non-U +1.2136e-01 (zeros=1), separated non-U endpoints=0 best=None, distinct=2203, t=36s
+N=16 b=2.475: min-E(U)=-1.110e-16, best non-U +2.5812e-02 (zeros=1), separated non-U endpoints=0 best=None, distinct=2517, t=38s
+N=16 b=2.6: min-E(U)=-2.220e-16, best non-U +3.5154e-02 (zeros=1), separated non-U endpoints=0 best=None, distinct=2483, t=40s
+N=16 b=3.0: min-E(U)=+0.000e+00, best non-U +6.0217e-02 (zeros=1), separated non-U endpoints=0 best=None, distinct=2383, t=44s
+N=16 b=3.6: min-E(U)=-1.110e-16, best non-U +8.6238e-02 (zeros=1), separated non-U endpoints=0 best=None, distinct=2262, t=42s
+N=20 b=2.475: min-E(U)=-1.110e-16, best non-U +1.6539e-02 (zeros=1), separated non-U endpoints=0 best=None, distinct=2638, t=61s
+N=20 b=2.6: min-E(U)=+0.000e+00, best non-U +2.4160e-02 (zeros=1), separated non-U endpoints=0 best=None, distinct=2595, t=62s
+N=20 b=3.0: min-E(U)=-2.220e-16, best non-U +4.4775e-02 (zeros=1), separated non-U endpoints=0 best=None, distinct=2455, t=69s
+N=20 b=3.6: min-E(U)=-3.331e-16, best non-U +6.6492e-02 (zeros=1), separated non-U endpoints=0 best=None, distinct=2330, t=66s
+[measure] {"label": "landscape: intensive adversarial search (3000 rand + 500 hops) at b=2.475..3.6, N=8..20", "agent": "landscape", "cmd": "python3 intensive.py", "cwd": "/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/landscape", "start_unix": 1795697277.493, "exit_code": 0, "wall_s": 631.332, "user_cpu_s": 627.916, "sys_cpu_s": 0.173, "cpu_s": 628.089, "avg_cores": 0.995, "peak_cores_sampled": 1.093, "peak_tree_rss_MiB": 81.1, "peak_tree_pss_MiB": 74.9, "max_single_proc_rss_MiB": 81.0, "peak_processes": 1, "machine_cores": 4}

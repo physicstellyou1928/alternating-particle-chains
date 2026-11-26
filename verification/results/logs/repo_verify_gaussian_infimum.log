@@ -1,0 +1,34 @@
+[0, 1, 2, 3]    E = 0.999633292157728
+[0, 1.5, 2, 2.5]    E = 0.924751872822186
+[0, 2, 2, 2]    E = 0.849687099565508
+675 deterministic random cells passed both energy and stability checks.
+N= 4  h=0.0400  excess/h^2=0.37039086  limit=0.37088222
+N= 4  h=0.0200  excess/h^2=0.37075933  limit=0.37088222
+N= 4  h=0.0100  excess/h^2=0.37085150  limit=0.37088222
+N= 4  h=0.0050  excess/h^2=0.37087454  limit=0.37088222
+N= 4  h=0.0025  excess/h^2=0.37088030  limit=0.37088222
+N= 6  h=0.0400  excess/h^2=0.73833475  limit=0.74176445
+N= 6  h=0.0200  excess/h^2=0.74090549  limit=0.74176445
+N= 6  h=0.0100  excess/h^2=0.74154961  limit=0.74176445
+N= 6  h=0.0050  excess/h^2=0.74171073  limit=0.74176445
+N= 6  h=0.0025  excess/h^2=0.74175102  limit=0.74176445
+N= 8  h=0.0400  excess/h^2=1.10202176  limit=1.11264667
+N= 8  h=0.0200  excess/h^2=1.10998019  limit=1.11264667
+N= 8  h=0.0100  excess/h^2=1.11197941  limit=1.11264667
+N= 8  h=0.0050  excess/h^2=1.11247982  limit=1.11264667
+N= 8  h=0.0025  excess/h^2=1.11260496  limit=1.11264667
+N= 4  balanced excess/h^2=0.37088192  sharp limit=0.37088222
+N= 6  balanced excess/h^2=0.49450892  sharp limit=0.49450963
+N= 8  balanced excess/h^2=0.74176200  sharp limit=0.74176445
+N=10  balanced excess/h^2=0.89011313  sharp limit=0.89011734
+N=12  balanced excess/h^2=1.11263843  sharp limit=1.11264667
+Grid N=4 mesh= 16 grid min=0.871692049829 balanced trial=0.871692049829
+Grid N=4 mesh= 32 grid min=0.855407512593 balanced trial=0.855407512593
+Grid N=4 mesh= 64 grid min=0.851131175865 balanced trial=0.851131175865
+Grid N=4 mesh=128 grid min=0.850048996298 balanced trial=0.850048996298
+Grid N=6 mesh= 16 grid min=0.927980536870 balanced trial=0.927980536870
+Grid N=6 mesh= 24 grid min=0.912984112405 balanced trial=0.912984112405
+Grid N=6 mesh= 32 grid min=0.907345330218 balanced trial=0.907345330218
+Grid N=8 mesh= 16 grid min=0.962413910252 balanced trial=0.962413910252
+Narrow Gaussian comparison passed.
+[measure] {"label": "repo_verify_gaussian_infimum", "agent": "run_all", "cmd": "python3 code/verify_gaussian_infimum.py", "cwd": "/home/user/alternating-particle-chains", "start_unix": 1795700187.656, "exit_code": 0, "wall_s": 0.608, "user_cpu_s": 0.593, "sys_cpu_s": 0.0, "cpu_s": 0.593, "avg_cores": 0.975, "peak_cores_sampled": 1.086, "peak_tree_rss_MiB": 12.1, "peak_tree_pss_MiB": 6.4, "max_single_proc_rss_MiB": 15.6, "peak_processes": 1, "machine_cores": 4}

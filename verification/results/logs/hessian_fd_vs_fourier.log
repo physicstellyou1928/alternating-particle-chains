@@ -1,0 +1,9 @@
+N=4 b=0.9: min eig FD -8.050165e-03 predicted -8.050165e-03; max |FD-pred| over spectrum 3.32e-11
+N=4 b=0.91: min eig FD +4.192420e-03 predicted +4.192420e-03; max |FD-pred| over spectrum 3.69e-11
+N=8 b=1.0: min eig FD -2.882552e-02 predicted -2.882552e-02; max |FD-pred| over spectrum 2.88e-11
+N=16 b=1.07: min eig FD -5.144626e-04 predicted -5.144626e-04; max |FD-pred| over spectrum 2.40e-11
+N=16 b=1.08: min eig FD +3.219756e-03 predicted +3.219756e-03; max |FD-pred| over spectrum 2.58e-11
+N=24 b=1.5: min eig FD +8.483994e-02 predicted +8.483994e-02; max |FD-pred| over spectrum 4.43e-11
+N=48 b=1.0815: min eig FD +1.047884e-04 predicted +1.047884e-04; max |FD-pred| over spectrum 4.31e-11
+N=48 b=1.08: min eig FD -8.420891e-05 predicted -8.420890e-05; max |FD-pred| over spectrum 4.30e-11
+[measure] {"label": "hessian_fd_vs_fourier", "agent": "run_all", "cmd": "python3 hessian_check.py", "cwd": "/home/user/alternating-particle-chains/verification/independent/landscape", "start_unix": 1795700202.775, "exit_code": 0, "wall_s": 0.204, "user_cpu_s": 0.101, "sys_cpu_s": 0.012, "cpu_s": 0.113, "avg_cores": 0.553, "peak_cores_sampled": 0.786, "peak_tree_rss_MiB": 30.5, "peak_tree_pss_MiB": 24.4, "max_single_proc_rss_MiB": 30.6, "peak_processes": 1, "machine_cores": 4}

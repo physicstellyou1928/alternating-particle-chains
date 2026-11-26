@@ -1,0 +1,47 @@
+kappa=0.05: n=2200  violations E<B1: 0  B1<EU: 0
+   min(E-B1)=1.97677e-22 at N,mode,ell=(4, 'period_doubling', 0.01134922715410982)
+   min(B1-EU)=1.166e-26 at N,mode,ell=(2, 'near_uniform', 0.010456769892768425)
+   min(E-EU)=3.95353e-22   min rel (E-B1)/E=1.97733e-22  min rel (B1-EU)/EU=1.16631e-26
+   identity sum(t-p)=1/4 sum t Delta^2: max rel err 2.372e-24 over 2176 resolvable cells, max abs err 4.724e-39;  rel |(E-B1) - (1/4N) sum t Delta^2| max 9.896e-24;  |E_direct - (1-mean p)| max 6.995e-40
+   float brute-force cross-check on 315 cells: max |diff| = 2.054e-14
+   min rel (E-B1)/E attained at (4, 'period_doubling', 0.01134922715410982);  min rel (B1-EU)/EU at (2, 'near_uniform', 0.010456769892768425)
+   max rel |E_(1-Q/N) - E_direct|/E = 1.313e-39;  max dps used 57;  unresolved (slack below working precision): 0 []
+   modes: {'one_big_gap': 256, 'clustered_pairs_odd': 235, 'lognormal': 259, 'two_scale': 217, 'period_doubling': 236, 'tiny_gap': 257, 'clustered_pairs': 236, 'dirichlet': 250, 'near_uniform': 254}   (8.6s)
+kappa=0.3: n=2200  violations E<B1: 0  B1<EU: 0
+   min(E-B1)=1.55563e-24 at N,mode,ell=(2, 'near_uniform', 44.2537303623946)
+   min(B1-EU)=2.64381e-22 at N,mode,ell=(8, 'near_uniform', 0.016982763097156597)
+   min(E-EU)=4.666e-20   min rel (E-B1)/E=4.42828e-20  min rel (B1-EU)/EU=2.65056e-22
+   identity sum(t-p)=1/4 sum t Delta^2: max rel err 7.83e-25 over 2188 resolvable cells, max abs err 7.4e-40;  rel |(E-B1) - (1/4N) sum t Delta^2| max 1.143e-24;  |E_direct - (1-mean p)| max 1.227e-40
+   float brute-force cross-check on 315 cells: max |diff| = 8.105e-15
+   min rel (E-B1)/E attained at (12, 'near_uniform', 0.020796662174682814);  min rel (B1-EU)/EU at (8, 'near_uniform', 0.016982763097156597)
+   max rel |E_(1-Q/N) - E_direct|/E = 2.21e-40;  max dps used 164;  unresolved (slack below working precision): 0 []
+   modes: {'tiny_gap': 231, 'one_big_gap': 269, 'clustered_pairs': 226, 'lognormal': 229, 'clustered_pairs_odd': 266, 'period_doubling': 251, 'dirichlet': 208, 'near_uniform': 286, 'two_scale': 234}   (17.0s)
+kappa=1.0: n=2200  violations E<B1: 0  B1<EU: 0
+   min(E-B1)=3.17893e-51 at N,mode,ell=(12, 'near_uniform', 45.79997165857451)
+   min(B1-EU)=1.54008e-31 at N,mode,ell=(12, 'near_uniform', 45.79997165857451)
+   min(E-EU)=1.54008e-31   min rel (E-B1)/E=1.23574e-31  min rel (B1-EU)/EU=2.15004e-21
+   identity sum(t-p)=1/4 sum t Delta^2: max rel err 6.704e-26 over 2158 resolvable cells, max abs err 2.516e-40;  rel |(E-B1) - (1/4N) sum t Delta^2| max 1.36e-25;  |E_direct - (1-mean p)| max 3.444e-41
+   float brute-force cross-check on 315 cells: max |diff| = 8.438e-15
+   min rel (E-B1)/E attained at (12, 'near_uniform', 45.79997165857451);  min rel (B1-EU)/EU at (2, 'near_uniform', 0.014141577053576028)
+   max rel |E_(1-Q/N) - E_direct|/E = 1.24e-40;  max dps used 411;  unresolved (slack below working precision): 0 []
+   modes: {'two_scale': 246, 'dirichlet': 229, 'period_doubling': 243, 'lognormal': 225, 'clustered_pairs_odd': 268, 'clustered_pairs': 235, 'one_big_gap': 263, 'near_uniform': 239, 'tiny_gap': 252}   (26.0s)
+kappa=3.0: n=2200  violations E<B1: 0  B1<EU: 0
+   min(E-B1)=3.69385e-134 at N,mode,ell=(14, 'near_uniform', 47.77033093494521)
+   min(B1-EU)=2.91499e-72 at N,mode,ell=(14, 'near_uniform', 47.77033093494521)
+   min(E-EU)=2.91499e-72   min rel (E-B1)/E=3.20349e-72  min rel (B1-EU)/EU=4.84973e-19
+   identity sum(t-p)=1/4 sum t Delta^2: max rel err 1.17e-25 over 2107 resolvable cells, max abs err 1.134e-40;  rel |(E-B1) - (1/4N) sum t Delta^2| max 9.908e-26;  |E_direct - (1-mean p)| max 2.726e-41
+   float brute-force cross-check on 315 cells: max |diff| = 4.119e-14
+   min rel (E-B1)/E attained at (14, 'near_uniform', 47.77033093494521);  min rel (B1-EU)/EU at (6, 'near_uniform', 0.02147994338128412)
+   max rel |E_(1-Q/N) - E_direct|/E = 2.873e-41;  max dps used 600;  unresolved (slack below working precision): 0 []
+   modes: {'period_doubling': 255, 'clustered_pairs_odd': 233, 'dirichlet': 257, 'clustered_pairs': 246, 'two_scale': 248, 'lognormal': 242, 'tiny_gap': 228, 'near_uniform': 254, 'one_big_gap': 237}   (37.7s)
+kappa=10.0: n=2200  violations E<B1: 0  B1<EU: 0
+   min(E-B1)=1.50407e-433 at N,mode,ell=(8, 'period_doubling', 49.78631900100748)
+   min(B1-EU)=1.18112e-217 at N,mode,ell=(8, 'period_doubling', 49.78631900100748)
+   min(E-EU)=1.18112e-217   min rel (E-B1)/E=1.13485e-217  min rel (B1-EU)/EU=1.07386e-18
+   identity sum(t-p)=1/4 sum t Delta^2: max rel err 7.703e-27 over 2026 resolvable cells, max abs err 5.955e-41;  rel |(E-B1) - (1/4N) sum t Delta^2| max 2.786e-26;  |E_direct - (1-mean p)| max 1.578e-41
+   float brute-force cross-check on 315 cells: max |diff| = 9.404e-14
+   min rel (E-B1)/E attained at (8, 'period_doubling', 49.78631900100748);  min rel (B1-EU)/EU at (10, 'near_uniform', 0.011113071110467365)
+   max rel |E_(1-Q/N) - E_direct|/E = 2.189e-41;  max dps used 600;  unresolved (slack below working precision): 0 []
+   modes: {'two_scale': 247, 'clustered_pairs': 227, 'dirichlet': 256, 'lognormal': 238, 'tiny_gap': 251, 'near_uniform': 226, 'clustered_pairs_odd': 246, 'period_doubling': 257, 'one_big_gap': 252}   (59.3s)
+TOTAL VIOLATIONS: 0   total time 59.3s
+[measure] {"label": "exp-kernel bound stress test: 2200 cells x 5 kappas, adaptive mpmath precision + note identity", "agent": "audit_riesz", "cmd": "python3 /tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_riesz/s3_exp_stress.py 2200", "cwd": "/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_riesz", "start_unix": 1795693428.714, "exit_code": 0, "wall_s": 59.463, "user_cpu_s": 59.31, "sys_cpu_s": 0.192, "cpu_s": 59.502, "avg_cores": 1.001, "peak_cores_sampled": 2.52, "peak_tree_rss_MiB": 43.6, "peak_tree_pss_MiB": 33.1, "max_single_proc_rss_MiB": 48.0, "peak_processes": 1, "machine_cores": 4}

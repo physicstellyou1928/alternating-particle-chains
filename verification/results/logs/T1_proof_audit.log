@@ -1,0 +1,92 @@
+========================================================================
+A. Fourier coefficient of K(t) = sum_n exp(-a (t+4n)^2)
+sympy c_m        = sqrt(pi)*exp(-pi**2*m**2/(16*a))/(4*sqrt(a))
+claimed c_m      = sqrt(pi)*exp(-pi**2*m**2/(16*a))/(4*sqrt(a))
+difference simp  = 0
+  t=0.0: direct K=1.03663150284781826301023111913  Fourier=1.03663150284781826301023111913  diff=0.0
+  t=0.37: direct K=1.01189596305079049054214047726  Fourier=1.01189596305079049054214047726  diff=-2.3e-41
+  t=1.5: direct K=0.779939654824408349093514477378  Fourier=0.779939654824408349093514477378  diff=-1.15e-41
+  t=2.9: direct K=0.862625617559370746587450223692  Fourier=0.862625617559370746587450223692  diff=0.0
+========================================================================
+B. Structure factors S_m(Y) = sum_j (-1)^j exp(i pi m y_j / 2)
+ m | S_m(U)   |S_m(U)|^2 | S_m(X)                  |S_m(X)|^2
+ -9 | 0        0         | sqrt(2)                2
+ -8 | 0        0         | 0                      0
+ -7 | 0        0         | sqrt(2)                2
+ -6 | 4        16        | 2                      4
+ -5 | 0        0         | -sqrt(2)               2
+ -4 | 0        0         | 4                      16
+ -3 | 0        0         | -sqrt(2)               2
+ -2 | 4        16        | 2                      4
+ -1 | 0        0         | sqrt(2)                2
+  0 | 0        0         | 0                      0
+  1 | 0        0         | sqrt(2)                2
+  2 | 4        16        | 2                      4
+  3 | 0        0         | -sqrt(2)               2
+  4 | 0        0         | 4                      16
+  5 | 0        0         | -sqrt(2)               2
+  6 | 4        16        | 2                      4
+  7 | 0        0         | sqrt(2)                2
+  8 | 0        0         | 0                      0
+  9 | 0        0         | sqrt(2)                2
+S_m(X) is 8-periodic in m; |S_m(X)|^2 by m mod 8: [0, 2, 4, 2, 16, 2, 4, 2]
+S_m(U) is 4-periodic in m; |S_m(U)|^2 by m mod 4: [0, 0, 16, 0]
+========================================================================
+C. Energies at a = 1/4: direct real-space sum vs Fourier formula (mpmath)
+q = exp(-pi^2/4) = 0.0848049724711137773021915226411
+E(U) direct  = 0.999633292157727799276818448946143211714
+E(U) Fourier = 0.999633292157727799276818448946143211714
+E(X) direct  = 0.9247518728221858058289171058806903918383
+E(X) Fourier = 0.9247518728221858058289171058806903918383
+paper: E(U)=0.999633292158, E(X)=0.924751872822
+|E(U)-0.999633292158| = 2.722e-13
+|E(X)-0.924751872822| = 1.8581e-13
+E(U)-E(X) = 0.0748814193355419934479013430655  (README zh: ~0.0748814; Lean README: > 1/36 = 0.02777777778 )
+closed form check E(U) = 1 - 4 sqrt(pi) sum_{k>=0} q^{(4k+2)^2}: 0.999633292157727799276818448946143211714
+R(U) = 0.001655141958521993796654883  R(X) = 0.3396336762815967344286453  4q = 0.3392198898844551092087661
+self-term check: with self-term NOT removed, E would be -0.00036670784227220072318 for U, i.e. differs by exactly f(0)=1
+========================================================================
+D. Arb-certified enclosures (Fourier series, |m|<=M, rigorous tail)
+E(U) in [0.9996332921577277992768184489461432117140 +/- 3.64e-41]
+E(X) in [0.9247518728221858058289171058806903918383 +/- 1.77e-41]
+E(U)-E(X) in [0.0748814193355419934479013430655 +/- 4.73e-32]  certified > 0: True
+paper value 0.999633292158 consistent with ball (|diff|<5e-13): True
+paper value 0.924751872822 consistent with ball (|diff|<5e-13): True
+========================================================================
+E. R(U) bound and the final inequality
+exponent (4k+2)^2 - 4 - 4k = 16k^2+12k >= 0 for k>=0: 16*k**2 + 12*k
+32q^4/(1-q^4) - 4q = -4*q*(q**4 + 8*q**3 - 1)/((q - 1)*(q + 1)*(q**2 + 1))  (numerator sign = sign of 8q^3+q^4-1 for 0<q<1)
+unique positive root of 8q^3+q^4=1: q* = 0.490186031419499578827207689693764771225304429723359524158328  => paper's q<=1/4 is conservative
+8q^3+q^4 at q=1/4 = 0.12890625000000000000000000000000000000000000000000000000000  <1: True
+q(a=1/4) = e^{-pi^2/4} = [0.084804972471113777302 +/- 1.92e-22] < 1/4: True
+q<=1/4  <=>  a <= pi^2/(16 ln 4) = [0.444963416405860 +/- 4.56e-16]
+========================================================================
+F. Species decomposition (zh table), a=1/4, per particle, directed pairs
+  AA: U=-0.386318602413  X=-0.386318602413  change=0.0
+  BB: U=-0.386318602413  X=-0.46138337567  change=-0.0750647732567
+  AB: U=1.77227049698  X=1.77245385091  change=0.000183353921136
+  total: U= 0.999633292158  X= 0.924751872822
+  ratio |dBB|/dAB = 409.3982435 (zh says 'about 409 times')
+========================================================================
+G. eps r^{-2} perturbation (g(r)=r^{-2}); periodic sum sum_n (t+4n)^{-2} = (pi^2/16)/sin^2(pi t/4)
+  E_g(U) closed = 1.64493406684823  direct(truncated) = 1.644934067
+  E_g(X) closed = 3.80391002958652  direct(truncated) = 3.80391003
+  E_g(U) should equal 2*sum_{m>=1}(-1)^{m+1} m^{-2} = pi^2/6 = 1.64493406684823
+  E_g(X)-E_g(U) = 2.1589759627383  (>0, consistent with Theorem 3 since r^-2 is CM in r)
+  strict inequality E_{f+eps g}(X) < E_{f+eps g}(U) holds iff eps < 0.0346837670395216
+========================================================================
+H. For which a does E_{f_a}(X) < E_{f_a}(U)?  (paper proves it for q<=1/4, i.e. a<=0.44503)
+  a=0.05 : E(X)-E(U) = -8.69233649809e-6
+  a=0.25 : E(X)-E(U) = -0.0748814193355
+  a=0.445: E(X)-E(U) = -0.150509676581
+  a=0.5  : E(X)-E(U) = -0.155459028241
+  a=0.6  : E(X)-E(U) = -0.148489476864
+  a=0.65 : E(X)-E(U) = -0.138812175262
+  a=0.7  : E(X)-E(U) = -0.126001840743
+  a=0.8  : E(X)-E(U) = -0.0936035439232
+  a=1    : E(X)-E(U) = -0.0155562400926
+  a=1.5  : E(X)-E(U) = 0.166242150213
+  a=2    : E(X)-E(U) = 0.279640599388
+  a=3    : E(X)-E(U) = 0.349075912844
+  crossing a* (E(X)=E(U)) = 1.038413878053515162  q(a*) = 0.552097161065637
+[measure] {"label": "T1_proof_audit", "agent": "run_all", "cmd": "python3 audit_thm1.py", "cwd": "/home/user/alternating-particle-chains/verification/independent/audit_gauss", "start_unix": 1795700192.856, "exit_code": 0, "wall_s": 1.947, "user_cpu_s": 1.85, "sys_cpu_s": 0.044, "cpu_s": 1.894, "avg_cores": 0.973, "peak_cores_sampled": 1.078, "peak_tree_rss_MiB": 70.1, "peak_tree_pss_MiB": 63.9, "max_single_proc_rss_MiB": 70.2, "peak_processes": 1, "machine_cores": 4}

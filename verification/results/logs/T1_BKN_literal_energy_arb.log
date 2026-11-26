@@ -1,0 +1,52 @@
+== (A) direct BKN double sum, rho = 1, f = exp(-r^2/4)
+  N= 4  E(e^rho)                         = [0.999633292157727799276818448946 +/- 1.44e-31]
+  N= 4  E(X repeated)                    = [0.924751872822185805828917105881 +/- 3.10e-31]
+  N= 4  E(e^rho)-E(X)                    = [0.0748814193355419934479013430655 +/- 4.73e-32]
+        certified E(X) < E(e^rho): True
+  N= 8  E(e^rho)                         = [0.999633292157727799276818448946 +/- 1.44e-31]
+  N= 8  E(X repeated)                    = [0.924751872822185805828917105881 +/- 3.10e-31]
+  N= 8  E(e^rho)-E(X)                    = [0.0748814193355419934479013430655 +/- 4.73e-32]
+        certified E(X) < E(e^rho): True
+  N=12  E(e^rho)                         = [0.999633292157727799276818448946 +/- 1.44e-31]
+  N=12  E(X repeated)                    = [0.924751872822185805828917105881 +/- 3.10e-31]
+  N=12  E(e^rho)-E(X)                    = [0.0748814193355419934479013430655 +/- 4.73e-32]
+        certified E(X) < E(e^rho): True
+  N=20  E(e^rho)                         = [0.999633292157727799276818448946 +/- 1.44e-31]
+  N=20  E(X repeated)                    = [0.924751872822185805828917105881 +/- 3.10e-31]
+  N=20  E(e^rho)-E(X)                    = [0.0748814193355419934479013430655 +/- 4.73e-32]
+        certified E(X) < E(e^rho): True
+  N=40  E(e^rho)                         = [0.999633292157727799276818448946 +/- 1.44e-31]
+  N=40  E(X repeated)                    = [0.924751872822185805828917105881 +/- 3.10e-31]
+  N=40  E(e^rho)-E(X)                    = [0.0748814193355419934479013430655 +/- 4.73e-32]
+        certified E(X) < E(e^rho): True
+
+== (B) Fourier / theta representation, N = L = 4, a = 1/4
+  q = exp(-pi^2/4)                       = [0.0848049724711137773021915226411 +/- 3.50e-33]
+  E(U)  Fourier                          = [0.999633292157727799276818448946 +/- 1.44e-31]
+  E(X)  Fourier                          = [0.924751872822185805828917105881 +/- 3.10e-31]
+  E(U)-E(X) Fourier                      = [0.0748814193355419934479013430655 +/- 4.73e-32]
+  (A) and (B) balls overlap: True True
+
+== (C) closed form E(e^1) = 2 sum_{j>=1} (-1)^{j+1} exp(-j^2/4)
+  closed form                            = [0.999633292157727799276818448946 +/- 1.44e-31]
+  overlaps (A): True
+
+== (D) repo's Fourier argument ingredients
+  |S_1(X)|^2                             = [2.00000000000000000000000000000 +/- 3e-34]
+  32 q^4/(1-q^4)                         = [0.00165522757216591861863513411546 +/- 1.25e-33]
+  4 q                                    = [0.339219889884455109208766090564 +/- 4.14e-31]
+  32q^4/(1-q^4) < 4q certified: True   q <= 1/4: True
+
+== (E) rigorous enclosures of BKN constants
+  p0 in [[0.655053471918 +/- 3.27e-14], [0.655053471918 +/- 3.27e-14]]  (BKN: p0 ~ 0.655)
+  p1 in [[1.46498458781 +/- 4.84e-12], [1.46498458781 +/- 4.84e-12]]  (BKN: p1 ~ 1.46498)
+  sign of 2 - 2^(1-p) zeta(p)  (coefficient of r^-p in BKN's F(r), eq. (2.1),
+  for the Riesz triple with the natural splitting Phi12+ = r^-p, Phi11- = Phi22- = r^-p):
+    p = 1.05:  [-17.879785 +/- 1.92e-7]
+    p = 1.20:  [-2.8677552 +/- 4.39e-8]
+    p = 1.40:  [-0.35356473 +/- 1.35e-9]
+    p = 1.46:  [-0.023616877 +/- 4.67e-10]
+    p = 1.47:  [0.023262794 +/- 1.33e-10]
+    p = 1.60:  [0.49195706 +/- 9.82e-10]
+    p = 2.00:  [1.1775330 +/- 3.35e-8]
+[measure] {"label": "T1_BKN_literal_energy_arb", "agent": "run_all", "cmd": "python3 certify_T1.py", "cwd": "/home/user/alternating-particle-chains/verification/independent/lit_bkn", "start_unix": 1795700189.562, "exit_code": 0, "wall_s": 0.102, "user_cpu_s": 0.078, "sys_cpu_s": 0.012, "cpu_s": 0.09, "avg_cores": 0.887, "peak_cores_sampled": 0.0, "peak_tree_rss_MiB": 4.4, "peak_tree_pss_MiB": 1.5, "max_single_proc_rss_MiB": 26.7, "peak_processes": 1, "machine_cores": 4}

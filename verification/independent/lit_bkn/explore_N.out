@@ -1,0 +1,22 @@
+a = 0.25:  (b = a*h^2 with h=1)
+  N= 2: E(e)=0.999633292158  min found=0.999633292158  diff=0.000e+00  min gap=1.000e+00
+  N= 4: E(e)=0.999633292158  min found=0.849687099572  diff=1.499e-01  min gap=1.292e-06
+  N= 6: E(e)=0.999633292158  min found=0.736850544242  diff=2.628e-01  min gap=3.414e-08
+  N= 8: E(e)=0.999633292158  min found=0.759157763233  diff=2.405e-01  min gap=6.402e-07
+  N=10: E(e)=0.999633292158  min found=0.766145375540  diff=2.335e-01  min gap=1.085e-07
+  N=12: E(e)=0.999633292158  min found=0.736850544797  diff=2.628e-01  min gap=2.495e-07
+a = 0.5:  (b = a*h^2 with h=1)
+  N= 2: E(e)=0.963945243665  min found=0.963945243665  diff=0.000e+00  min gap=1.000e+00
+  N= 4: E(e)=0.963945243665  min found=0.634999835839  diff=3.289e-01  min gap=1.809e-08
+  N= 6: E(e)=0.963945243665  min found=0.674072654747  diff=2.899e-01  min gap=7.900e-08
+  N= 8: E(e)=0.963945243665  min found=0.634999836080  diff=3.289e-01  min gap=2.809e-07
+  N=10: E(e)=0.963945243665  min found=0.635146566068  diff=3.288e-01  min gap=9.515e-10
+  N=12: E(e)=0.963945243665  min found=0.634999837293  diff=3.289e-01  min gap=6.890e-09
+a = 1.0:  (b = a*h^2 with h=1)
+  N= 2: E(e)=0.699374199131  min found=0.699374199131  diff=0.000e+00  min gap=1.000e+00
+  N= 4: E(e)=0.699374199131  min found=0.518315526743  diff=1.811e-01  min gap=1.111e-05
+  N= 6: E(e)=0.699374199131  min found=0.473701088498  diff=2.257e-01  min gap=1.196e-06
+  N= 8: E(e)=0.699374199131  min found=0.502296160460  diff=1.971e-01  min gap=4.609e-06
+  N=10: E(e)=0.699374199131  min found=0.474593895601  diff=2.248e-01  min gap=3.534e-07
+  N=12: E(e)=0.699374199131  min found=0.473701091146  diff=2.257e-01  min gap=1.791e-06
+[measure] {"label": "float multistart minimisation of BKN energy, Gaussian, N=2..12, rho=1", "agent": "lit_bkn", "cmd": "python3 -I /tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lit_bkn/explore_N.py", "cwd": "/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/lit_bkn", "start_unix": 1795691811.345, "exit_code": 0, "wall_s": 20.835, "user_cpu_s": 20.474, "sys_cpu_s": 0.058, "cpu_s": 20.532, "avg_cores": 0.985, "peak_cores_sampled": 1.083, "peak_tree_rss_MiB": 76.4, "peak_tree_pss_MiB": 70.3, "max_single_proc_rss_MiB": 77.3, "peak_processes": 1, "machine_cores": 4}

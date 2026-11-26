@@ -1,0 +1,31 @@
+[OK] (a) closed form of periodized exp kernel
+[OK] (a) -K''+k^2 K = 0 on (0,L)
+[OK] (a) K'(0+)-K'(L-) = -2*kappa  (should be -2*kappa)
+[OK] (a) numeric image sum vs closed form, diff=-9.86e-32
+    (b) residual via integration by parts: 0
+[OK] (b) per-gap minimum formula (residual simplifies to 0)
+[OK] (b) minimality spot check args=(0.3, 2.0, 1.0, -0.5): J(pert)-min = 0.0426234 > 0, |pen-claimed|=7.89e-31
+[OK] (b) minimality spot check args=(5.0, 0.01, 0.2, 0.3): J(pert)-min = 0.493605 > 0, |pen-claimed|=1.5e-28
+[OK] (b) minimality spot check args=(0.05, 7.0, -1.0, -1.0): J(pert)-min = 0.0713722 > 0, |pen-claimed|=1.23e-31
+[OK] (c) s=1: critical point {v: tau, w: -tau}, sup value = tau (should be tau=tanh(kd/2))
+[OK] (c) s=1: Hessian of gap functional negative definite (det=1, trace=-tau - 1/tau)
+[OK] (c) s=-1: critical point {v: -tau, w: tau}, sup value = tau (should be tau=tanh(kd/2))
+[OK] (c) s=-1: Hessian of gap functional negative definite (det=1, trace=-tau - 1/tau)
+[OK] (d) splitting identity N=2
+    (d) N=3 (odd): identity holds? False  (expected False: evenness needed)
+[OK] (d) splitting identity N=4
+    (d) N=5 (odd): identity holds? False  (expected False: evenness needed)
+[OK] (d) splitting identity N=6
+    (d) N=7 (odd): identity holds? False  (expected False: evenness needed)
+[OK] (d) splitting identity N=8
+    (d) N=9 (odd): identity holds? False  (expected False: evenness needed)
+[OK] (d) splitting identity N=10
+    (d) N=11 (odd): identity holds? False  (expected False: evenness needed)
+[OK] (e) 1+2 sum (-q)^m = (1 - q)/(q + 1) equals tanh(k l/2) at q=e^(-k l)
+[OK] (f) Laplace transform gives r**(-p)
+[OK] (f) Gamma(p)^-1 int (1-tanh(k l/2)) k^(p-1) dk = 2 l^-p eta(p) for p in {0.1,...,6}, l in {0.37,1,4.5} (mpmath quad, 1e-18)
+[OK] (g) N=2: recurrence True, pair relation True, identity sum(t-p)=1/4 sum t Delta^2 exact: True  (0.1s)
+[OK] (g) N=4: recurrence True, pair relation True, identity sum(t-p)=1/4 sum t Delta^2 exact: True  (0.4s)
+[OK] (g) N=6: recurrence True, pair relation True, identity sum(t-p)=1/4 sum t Delta^2 exact: True  (1.6s)
+ALL OK   total 3.7s
+[measure] {"label": "T3_symbolic_proof_steps", "agent": "run_all", "cmd": "python3 s1_symbolic.py", "cwd": "/home/user/alternating-particle-chains/verification/independent/audit_riesz", "start_unix": 1795700194.983, "exit_code": 0, "wall_s": 4.194, "user_cpu_s": 4.066, "sys_cpu_s": 0.052, "cpu_s": 4.118, "avg_cores": 0.982, "peak_cores_sampled": 1.078, "peak_tree_rss_MiB": 76.9, "peak_tree_pss_MiB": 70.7, "max_single_proc_rss_MiB": 77.0, "peak_processes": 1, "machine_cores": 4}

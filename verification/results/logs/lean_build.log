@@ -1,0 +1,48 @@
+ℹ [1487/1488] Replayed ArithmeticBounds
+info: ArithmeticBounds.lean:48:0: 'AlternatingChain.weight_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticBounds.lean:49:0: 'AlternatingChain.headPoly_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticBounds.lean:50:0: 'AlternatingChain.weight_pow81' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ArithmeticBounds.lean:51:0: 'AlternatingChain.weight_pow19' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2076/2121] Replayed GaussianClass
+info: GaussianClass.lean:35:0: 'AlternatingParticleChains.gaussian_profile_completely_monotone' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: GaussianClass.lean:36:0: 'AlternatingParticleChains.gaussian_has_admissible_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2077/2121] Replayed Direct
+info: Direct.lean:94:0: 'AlternatingGaussian.Direct.shell_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Direct.lean:95:0: 'AlternatingGaussian.Direct.shell_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2078/2121] Replayed PhysicalCellCore
+info: PhysicalCellCore.lean:87:0: 'AlternatingGaussian.PhysicalCell.uniform_admissible' depends on axioms: [propext]
+info: PhysicalCellCore.lean:88:0: 'AlternatingGaussian.PhysicalCell.shifted_admissible' depends on axioms: [propext]
+info: PhysicalCellCore.lean:89:0: 'AlternatingGaussian.PhysicalCell.step_iff_unique_image' depends on axioms: [propext, Quot.sound]
+info: PhysicalCellCore.lean:90:0: 'AlternatingGaussian.PhysicalCell.step_periodic' depends on axioms: [propext, Quot.sound]
+info: PhysicalCellCore.lean:91:0: 'AlternatingGaussian.PhysicalCell.counts_uniform' depends on axioms: [propext]
+info: PhysicalCellCore.lean:92:0: 'AlternatingGaussian.PhysicalCell.counts_shifted' depends on axioms: [propext]
+info: PhysicalCellCore.lean:141:0: 'AlternatingGaussian.PhysicalCell.matches_iff_image' depends on axioms: [propext, Quot.sound]
+info: PhysicalCellCore.lean:142:0: 'AlternatingGaussian.PhysicalCell.matches_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PhysicalCellCore.lean:168:0: 'AlternatingGaussian.PhysicalCell.displacement_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+ℹ [2079/2121] Replayed ParticleEnergy
+info: ParticleEnergy.lean:48:0: 'AlternatingGaussian.PhysicalCell.actual_pair_difference' depends on axioms: [propext]
+info: ParticleEnergy.lean:49:0: 'AlternatingGaussian.PhysicalCell.energy_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ParticleEnergy.lean:50:0: 'AlternatingGaussian.PhysicalCell.gaussian_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2090/2121] Replayed ImageReindex
+info: ImageReindex.lean:43:0: 'AlternatingGaussian.PhysicalCell.tsum_period_images' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ImageReindex.lean:44:0: 'AlternatingGaussian.PhysicalCell.tsum_signed_shells' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2091/2121] Replayed PeriodicGaussian
+info: PeriodicGaussian.lean:166:0: 'AlternatingGaussian.PhysicalCell.literal_gaussian_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PeriodicGaussian.lean:167:0: 'AlternatingGaussian.PhysicalCell.periodEnergy_eq_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: PeriodicGaussian.lean:168:0: 'AlternatingGaussian.PhysicalCell.period_energy_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: PeriodicGaussian.lean:169:0: 'AlternatingGaussian.PhysicalCell.gaussian_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2092/2121] Replayed GaussianMargin
+info: GaussianMargin.lean:20:0: 'AlternatingGaussian.PhysicalCell.gaussian_energy_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2935/2936] Replayed Counterexample
+info: Counterexample.lean:29:0: 'AlternatingParticleChains.admissible_gaussian_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Counterexample.lean:30:0: 'AlternatingParticleChains.admissible_cells_and_energy_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2936 jobs).
+[measure] {"label": "lean_build", "agent": "run_all", "cmd": "lake build", "cwd": "/home/user/alternating-particle-chains/lean", "start_unix": 1795700161.849, "exit_code": 0, "wall_s": 2.954, "user_cpu_s": 1.594, "sys_cpu_s": 1.61, "cpu_s": 3.204, "avg_cores": 1.085, "peak_cores_sampled": 1.792, "peak_tree_rss_MiB": 809.5, "peak_tree_pss_MiB": 807.6, "max_single_proc_rss_MiB": 809.2, "peak_processes": 2, "machine_cores": 4}

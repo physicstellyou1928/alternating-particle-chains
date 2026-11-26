@@ -1,0 +1,39 @@
+[direct] M=6: tail bound on E = 2.316e-62
+  E(U) direct                = [0.99963329215772779927681844894614 +/- 3.22e-33]   (rad ~ 2.32e-62)
+  E(X) direct                = [0.92475187282218580582891710588069 +/- 3.92e-34]   (rad ~ 2.32e-62)
+[direct] M=12: tail bound on E = 5.617e-250
+  E(U) direct                = [0.99963329215772779927681844894614 +/- 3.22e-33]   (rad ~ 2.34e-95)
+  E(X) direct                = [0.92475187282218580582891710588069 +/- 3.92e-34]   (rad ~ 2.26e-95)
+[direct] M=20: tail bound on E = 0.000e+00
+  E(U) direct                = [0.99963329215772779927681844894614 +/- 3.22e-33]   (rad ~ 3.49e-95)
+  E(X) direct                = [0.92475187282218580582891710588069 +/- 3.92e-34]   (rad ~ 3.40e-95)
+[fourier] Mf=6: tail bound on E = 2.204e-52
+  E(U) fourier               = [0.99963329215772779927681844894614 +/- 3.22e-33]   (rad ~ 2.20e-52)
+  E(X) fourier               = [0.92475187282218580582891710588069 +/- 3.92e-34]   (rad ~ 2.20e-52)
+[fourier] Mf=12: tail bound on E = 5.673e-181
+  E(U) fourier               = [0.99963329215772779927681844894614 +/- 3.22e-33]   (rad ~ 4.74e-97)
+  E(X) fourier               = [0.92475187282218580582891710588069 +/- 3.92e-34]   (rad ~ 1.79e-96)
+[fourier] Mf=20: tail bound on E = 0.000e+00
+  E(U) fourier               = [0.99963329215772779927681844894614 +/- 3.22e-33]   (rad ~ 4.75e-97)
+  E(X) fourier               = [0.92475187282218580582891710588069 +/- 3.92e-34]   (rad ~ 2.15e-96)
+
+overlap E(U) direct/fourier: True
+overlap E(X) direct/fourier: True
+E(U) (intersection)          = [0.9996332921577277992768184489461432117140 +/- 3.64e-41]   (rad ~ 9.36e-97)
+E(X) (intersection)          = [0.9247518728221858058289171058806903918383 +/- 1.77e-41]   (rad ~ 2.34e-96)
+E(U)-E(X) direct             = [0.07488141933554199344790134306545281987572 +/- 1.30e-42]   (rad ~ 6.89e-95)
+E(U)-E(X) fourier            = [0.07488141933554199344790134306545281987572 +/- 1.30e-42]   (rad ~ 2.62e-96)
+E(U)-E(X) single-sum         = [0.07488141933554199344790134306545281987572 +/- 1.30e-42]   (rad ~ 1.68e-96)
+E(U)-E(X) > 0 certified (direct)  : True
+E(U)-E(X) > 0 certified (fourier) : True
+E(U)-E(X) > 1/36 certified        : True True
+margin over 1/36: [0.047103641557764215670 +/- 1.24e-22]
+
+E(U)       certified [0.999633292157727799276818448946 +/- 1.44e-31]  claimed 0.999633292158  |diff| <= 2.722e-13  (within 0.5e-12: True)
+E(X)       certified [0.924751872822185805828917105881 +/- 3.10e-31]  claimed 0.924751872822  |diff| <= 1.858e-13  (within 0.5e-12: True)
+E(U)-E(X)  certified [0.0748814193355419934479013430655 +/- 4.73e-32]  claimed 0.074881419336  |diff| <= 4.580e-13  (within 0.5e-12: True)
+q = exp(-pi^2/4)             = [0.084804972471113777302191522641103 +/- 4.88e-34]   (rad ~ 3.42e-97)
+sqrt(pi/a)/16                = [0.22155673136318950341227093541764 +/- 3.15e-33]   (rad ~ 1.50e-97)
+R(U)                         = [0.0016551419585219937966548828922366 +/- 1.66e-36]   (rad ~ 4.23e-96)
+R(X)                         = [0.33963367628159673442864525147647 +/- 2.02e-33]   (rad ~ 1.10e-95)
+[measure] {"label": "T1_direct_vs_fourier_arb", "agent": "run_all", "cmd": "python3 part1_T1.py", "cwd": "/home/user/alternating-particle-chains/verification/independent/rigorous_numerics", "start_unix": 1795700189.698, "exit_code": 0, "wall_s": 0.102, "user_cpu_s": 0.038, "sys_cpu_s": 0.009, "cpu_s": 0.047, "avg_cores": 0.458, "peak_cores_sampled": 0.0, "peak_tree_rss_MiB": 5.9, "peak_tree_pss_MiB": 2.3, "max_single_proc_rss_MiB": 26.8, "peak_processes": 1, "machine_cores": 4}

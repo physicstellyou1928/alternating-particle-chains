@@ -1,0 +1,23 @@
+p=0.1   cells=2000 (mp-rechecked 872)  violations E<B_R: 0  B_R<E(U): 0
+     min (E-B_R)/B_R = 9.195e-19 at (2, 'near_uniform', 1.229);  min (B_R-EU)/EU = 7.125e-19 at (2, 'near_uniform', 1.229);  min (E-EU)/EU = 1.632e-18 at (2, 'near_uniform', 1.229)
+     float-vs-mp max rel discrepancy on rechecked cells: 8.20e-14   (210s)
+p=0.3   cells=2000 (mp-rechecked 800)  violations E<B_R: 0  B_R<E(U): 0
+     min (E-B_R)/B_R = 1.108e-16 at (4, 'near_uniform', 1.149);  min (B_R-EU)/EU = 1.329e-16 at (4, 'near_uniform', 1.149);  min (E-EU)/EU = 2.437e-16 at (4, 'near_uniform', 1.149)
+     float-vs-mp max rel discrepancy on rechecked cells: 1.57e-14   (388s)
+p=0.5   cells=2000 (mp-rechecked 729)  violations E<B_R: 0  B_R<E(U): 0
+     min (E-B_R)/B_R = 2.549e-16 at (6, 'near_uniform', 0.2877);  min (B_R-EU)/EU = 1.390e-15 at (16, 'near_uniform', 1.1309);  min (E-EU)/EU = 1.856e-15 at (16, 'near_uniform', 1.1309)
+     float-vs-mp max rel discrepancy on rechecked cells: 4.15e-15   (502s)
+p=0.65  cells=2000 (mp-rechecked 721)  violations E<B_R: 0  B_R<E(U): 0
+     min (E-B_R)/B_R = 1.556e-16 at (4, 'near_uniform', 0.2424);  min (B_R-EU)/EU = 7.091e-16 at (4, 'near_uniform', 0.2424);  min (E-EU)/EU = 8.647e-16 at (4, 'near_uniform', 0.2424)
+     float-vs-mp max rel discrepancy on rechecked cells: 3.31e-15   (653s)
+p=1     cells=2000 (mp-rechecked 744)  violations E<B_R: 0  B_R<E(U): 0
+     min (E-B_R)/B_R = 4.942e-16 at (14, 'near_uniform', 5.4263);  min (B_R-EU)/EU = 2.125e-15 at (2, 'near_uniform', 0.1977);  min (E-EU)/EU = 3.225e-15 at (2, 'near_uniform', 0.1977)
+     float-vs-mp max rel discrepancy on rechecked cells: 1.46e-15   (662s)
+p=2     cells=2000 (mp-rechecked 737)  violations E<B_R: 0  B_R<E(U): 0
+     min (E-B_R)/B_R = 5.964e-23 at (2, 'near_uniform', 7.3407);  min (B_R-EU)/EU = 2.552e-22 at (2, 'near_uniform', 7.3407);  min (E-EU)/EU = 3.148e-22 at (2, 'near_uniform', 7.3407)
+     float-vs-mp max rel discrepancy on rechecked cells: 6.33e-16   (737s)
+p=6     cells=2000 (mp-rechecked 2000)  violations E<B_R: 0  B_R<E(U): 0
+     min (E-B_R)/B_R = 4.372e-16 at (10, 'near_uniform', 0.2586);  min (B_R-EU)/EU = 4.734e-14 at (12, 'near_uniform', 0.12);  min (E-EU)/EU = 4.784e-14 at (12, 'near_uniform', 0.12)
+     float-vs-mp max rel discrepancy on rechecked cells: 7.99e-16   (946s)
+TOTAL VIOLATIONS: 0   time 946s
+[measure] {"label": "Riesz random-cell stress REDO: 2000 cells x 7 p, accurate float screen + mpmath recheck (slack<5e-2)", "agent": "audit_riesz", "cmd": "python3 /tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_riesz/s5c_riesz_stress_acc.py 2000", "cwd": "/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_riesz", "start_unix": 1795696120.755, "exit_code": 0, "wall_s": 946.359, "user_cpu_s": 936.146, "sys_cpu_s": 0.065, "cpu_s": 936.211, "avg_cores": 0.989, "peak_cores_sampled": 1.204, "peak_tree_rss_MiB": 37.7, "peak_tree_pss_MiB": 25.3, "max_single_proc_rss_MiB": 37.7, "peak_processes": 1, "machine_cores": 4}

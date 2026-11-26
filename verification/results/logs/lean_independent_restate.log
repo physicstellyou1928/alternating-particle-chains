@@ -1,0 +1,8 @@
+/home/user/alternating-particle-chains/verification/independent/lean_audit/Restate.lean:278:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'LeanAudit.T1_restated_realspace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanAudit.T1_restated_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanAudit.repo_energies_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LeanAudit.summand_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+[measure] {"label": "lean_independent_restate", "agent": "run_all", "cmd": "lake env lean /home/user/alternating-particle-chains/verification/independent/lean_audit/Restate.lean", "cwd": "/home/user/alternating-particle-chains/lean", "start_unix": 1795700173.552, "exit_code": 0, "wall_s": 8.602, "user_cpu_s": 11.055, "sys_cpu_s": 0.823, "cpu_s": 11.878, "avg_cores": 1.381, "peak_cores_sampled": 3.763, "peak_tree_rss_MiB": 4121.5, "peak_tree_pss_MiB": 3476.0, "max_single_proc_rss_MiB": 3349.2, "peak_processes": 2, "machine_cores": 4}

@@ -1,0 +1,89 @@
+=== (a) energy formulas cross-check ===
+max |H_gap - H_img| over 300 random cells: 1.243e-14
+=== (b) random deletion tests (L>=4, shortest gap <= D) ===
+  n: 6000
+  min_cost: 0.6676311590331574
+  min_cost_hi: 0.6676311590331574
+  min_cost_lo: 1.5606043929457536
+  decomp_err: 2.4868995751603507e-14
+  parity_fail: 0
+  Bhi_min: 0.0
+  Blo_slack_min: 1.4150827520368247e-12
+  s1_fail: 0
+  worst cfg: N=8, L=25.4848, min gap=1.0475
+  time 1.1s
+=== (c) adversarial minimisation of the deletion cost ===
+  L= 4.00 N= 2 range d<1/2   : min cost 1.557611 (d*=0.50000, max gap 3.500)
+  L= 4.00 N= 2 range [1/2,D] : min cost 0.666995 (d*=1.04815, max gap 2.952)
+  L= 4.00 N= 4 range d<1/2   : min cost 1.750499 (d*=0.32914, max gap 3.013)
+  L= 4.00 N= 4 range [1/2,D] : min cost 1.814281 (d*=0.64260, max gap 1.357)
+  L= 4.00 N= 6 range d<1/2   : min cost 1.675982 (d*=0.27224, max gap 2.608)
+  L= 4.00 N= 6 range [1/2,D] : min cost 2.140663 (d*=0.50000, max gap 1.500)
+  L= 4.00 N= 8 range d<1/2   : min cost 1.717259 (d*=0.16867, max gap 2.367)
+  L= 4.00 N=10 range d<1/2   : min cost 1.756174 (d*=0.13749, max gap 2.204)
+  L= 4.50 N= 2 range d<1/2   : min cost 1.557602 (d*=0.50000, max gap 4.000)
+  L= 4.50 N= 2 range [1/2,D] : min cost 0.666680 (d*=1.04815, max gap 3.452)
+  L= 4.50 N= 4 range d<1/2   : min cost 1.696125 (d*=0.50000, max gap 1.750)
+  L= 4.50 N= 4 range [1/2,D] : min cost 1.483476 (d*=0.86768, max gap 1.382)
+  L= 4.50 N= 6 range d<1/2   : min cost 1.675861 (d*=0.27235, max gap 3.108)
+/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_dilute/test_lemma.py:143: RuntimeWarning: overflow encountered in exp
+  dd = dlo + (dhi - dlo) / (1.0 + np.exp(-u))
+  L= 4.50 N= 6 range [1/2,D] : min cost 1.993235 (d*=0.50000, max gap 1.750)
+  L= 4.50 N= 8 range d<1/2   : min cost 1.717096 (d*=0.16880, max gap 2.866)
+  L= 4.50 N= 8 range [1/2,D] : min cost 2.290345 (d*=0.50000, max gap 0.750)
+  L= 4.50 N=10 range d<1/2   : min cost 1.729846 (d*=0.16001, max gap 1.461)
+  L= 5.00 N= 2 range d<1/2   : min cost 1.557602 (d*=0.50000, max gap 4.500)
+  L= 5.00 N= 2 range [1/2,D] : min cost 0.666667 (d*=1.04815, max gap 3.952)
+  L= 5.00 N= 4 range d<1/2   : min cost 1.615914 (d*=0.50000, max gap 2.000)
+  L= 5.00 N= 4 range [1/2,D] : min cost 1.137200 (d*=1.04528, max gap 1.455)
+  L= 5.00 N= 6 range d<1/2   : min cost 1.671467 (d*=0.23048, max gap 3.579)
+  L= 5.00 N= 6 range [1/2,D] : min cost 1.847149 (d*=0.50000, max gap 1.500)
+  L= 5.00 N= 8 range d<1/2   : min cost 1.757938 (d*=0.21404, max gap 3.502)
+  L= 5.00 N= 8 range [1/2,D] : min cost 2.144040 (d*=0.50000, max gap 1.500)
+  L= 5.00 N=10 range d<1/2   : min cost 1.766307 (d*=0.14784, max gap 3.331)
+  L= 6.00 N= 2 range d<1/2   : min cost 1.557602 (d*=0.50000, max gap 5.500)
+  L= 6.00 N= 2 range [1/2,D] : min cost 0.666667 (d*=1.04815, max gap 4.952)
+  L= 6.00 N= 4 range d<1/2   : min cost 1.564355 (d*=0.50000, max gap 2.500)
+  L= 6.00 N= 4 range [1/2,D] : min cost 0.754296 (d*=1.04815, max gap 1.952)
+  L= 6.00 N= 6 range d<1/2   : min cost 1.616370 (d*=0.50000, max gap 2.000)
+  L= 6.00 N= 6 range [1/2,D] : min cost 1.494786 (d*=0.69151, max gap 1.617)
+  L= 6.00 N= 8 range d<1/2   : min cost 1.756488 (d*=0.20729, max gap 4.486)
+  L= 6.00 N= 8 range [1/2,D] : min cost 1.913252 (d*=0.50000, max gap 2.000)
+  L= 6.00 N=10 range d<1/2   : min cost 1.782421 (d*=0.29333, max gap 2.120)
+  L= 6.00 N=10 range [1/2,D] : min cost 2.144049 (d*=0.50000, max gap 1.500)
+  L= 8.00 N= 2 range d<1/2   : min cost 1.557602 (d*=0.50000, max gap 7.500)
+  L= 8.00 N= 2 range [1/2,D] : min cost 0.666667 (d*=1.04815, max gap 6.952)   <-- BELOW 2/3
+  L= 8.00 N= 4 range d<1/2   : min cost 1.557620 (d*=0.50000, max gap 3.500)
+  L= 8.00 N= 4 range [1/2,D] : min cost 0.667323 (d*=1.04815, max gap 2.952)
+  L= 8.00 N= 6 range d<1/2   : min cost 1.558058 (d*=0.50000, max gap 3.000)
+  L= 8.00 N= 6 range [1/2,D] : min cost 0.772045 (d*=1.04815, max gap 1.904)
+  L= 8.00 N= 8 range d<1/2   : min cost 1.564373 (d*=0.50000, max gap 2.500)
+  L= 8.00 N= 8 range [1/2,D] : min cost 1.311084 (d*=0.74355, max gap 1.769)
+  L= 8.00 N=10 range d<1/2   : min cost 1.675876 (d*=0.27233, max gap 2.911)
+  L= 8.00 N=10 range [1/2,D] : min cost 1.603362 (d*=0.53990, max gap 1.840)
+  L=12.00 N= 2 range d<1/2   : min cost 1.557602 (d*=0.50000, max gap 11.500)
+  L=12.00 N= 2 range [1/2,D] : min cost 0.666667 (d*=1.04815, max gap 10.952)   <-- BELOW 2/3
+  L=12.00 N= 4 range d<1/2   : min cost 1.557602 (d*=0.50000, max gap 5.500)
+  L=12.00 N= 4 range [1/2,D] : min cost 0.666667 (d*=1.04815, max gap 4.952)
+  L=12.00 N= 6 range d<1/2   : min cost 1.557602 (d*=0.50000, max gap 5.000)
+  L=12.00 N= 6 range [1/2,D] : min cost 0.666668 (d*=1.04815, max gap 3.904)
+  L=12.00 N= 8 range d<1/2   : min cost 1.675856 (d*=0.27236, max gap 5.391)
+  L=12.00 N= 8 range [1/2,D] : min cost 0.667815 (d*=1.04815, max gap 2.856)
+  L=12.00 N=10 range d<1/2   : min cost 1.750320 (d*=0.32949, max gap 5.012)
+  L=12.00 N=10 range [1/2,D] : min cost 0.805340 (d*=1.01653, max gap 1.934)
+  L= 2.00 N= 2 range d<1/2   : min cost 1.699007 (d*=0.50000, max gap 1.500)
+  L= 2.00 N= 2 range [1/2,D] : min cost 1.398748 (d*=1.00000, max gap 1.000)
+  L= 2.00 N= 4 range d<1/2   : min cost 1.905256 (d*=0.21792, max gap 1.346)
+  L= 2.00 N= 6 range d<1/2   : min cost 1.868744 (d*=0.16064, max gap 1.002)
+  L= 2.00 N= 8 range d<1/2   : min cost 1.892770 (d*=0.12668, max gap 0.931)
+  L= 2.00 N=10 range d<1/2   : min cost 1.908126 (d*=0.08981, max gap 0.821)
+  L= 3.00 N= 2 range d<1/2   : min cost 1.560978 (d*=0.50000, max gap 2.500)
+  L= 3.00 N= 2 range [1/2,D] : min cost 0.710482 (d*=1.04815, max gap 1.952)
+  L= 3.00 N= 4 range d<1/2   : min cost 1.768345 (d*=0.30789, max gap 2.076)
+  L= 3.00 N= 4 range [1/2,D] : min cost 1.999267 (d*=0.50000, max gap 1.500)
+  L= 3.00 N= 6 range d<1/2   : min cost 1.693766 (d*=0.26067, max gap 1.665)
+  L= 3.00 N= 8 range d<1/2   : min cost 1.735313 (d*=0.15970, max gap 1.452)
+  L= 3.00 N=10 range d<1/2   : min cost 1.759876 (d*=0.13787, max gap 1.326)
+
+Note: lemma claims cost >= 2/3 only for L >= 4; L = 2, 3 rows are out-of-scope probes.
+[measure] {"label": "deletion lemma: random + adversarial cost minimisation (float)", "agent": "audit_dilute", "cmd": "python3 /tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_dilute/test_lemma.py", "cwd": "/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_dilute", "start_unix": 1795697790.453, "exit_code": 0, "wall_s": 18.681, "user_cpu_s": 18.52, "sys_cpu_s": 0.028, "cpu_s": 18.548, "avg_cores": 0.993, "peak_cores_sampled": 1.088, "peak_tree_rss_MiB": 74.1, "peak_tree_pss_MiB": 54.6, "max_single_proc_rss_MiB": 74.6, "peak_processes": 1, "machine_cores": 4}

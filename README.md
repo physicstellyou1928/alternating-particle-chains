@@ -58,3 +58,7 @@ Questions and corrections are welcome through this repository’s Issues tab. �
 ## Dilute Gaussian chains / 低密度交替高斯链
 
 For the Gaussian interaction, equal spacing uniquely minimizes the energy whenever the dimensionless squared mean spacing satisfies $ah^2\ge4$, for every even period and without an imposed minimum gap. Near minimizers at fixed density converge to uniform spacing in mean absolute gap deviation. [English proof](en/dilute-crystallization.md) · [English PDF](en/dilute-crystallization.pdf) · [中文证明](zh/dilute-crystallization.md) · [中文 PDF](zh/dilute-crystallization.pdf) · [Verification script](code/verify_dilute_crystallization.py)
+
+## Independent verification / 独立验证
+
+A reproducible verification environment is in [verification/](verification/README.md). It rebuilds the Lean proofs, runs the repository's checks, and runs 15 independently written checks in Arb ball arithmetic, sympy and mpmath. Run `bash verification/setup_env.sh`, then `bash verification/run_all.sh`. 可复现的验证环境见 [verification/](verification/README.md)，含中文验证报告 [REPORT_zh.md](verification/REPORT_zh.md) 与计算资源统计 [RESOURCE_USAGE.md](verification/RESOURCE_USAGE.md)。

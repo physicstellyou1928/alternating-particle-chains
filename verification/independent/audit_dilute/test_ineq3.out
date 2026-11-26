@@ -1,0 +1,22 @@
+=== (2) Jensen bound on [D,oo)^M ===
+  min (H_M - M e(s) - 2(1-R) sum F) over 3000 random cells: 3.560e-13 (must be >= 0)
+=== (3) full chain, h >= 2 ===
+  h= 2.00: min[H_N-H_M-(N-M)/3]=0.000e+00  min[slack of (3)]=1.400e-05  min[H_N-N e(h)]=1.453e-05  (cells with deletions 1029, with M=0 132, mu(h)=0.329674)
+  h= 2.01: min[H_N-H_M-(N-M)/3]=0.000e+00  min[slack of (3)]=2.139e-06  min[H_N-N e(h)]=2.219e-06  (cells with deletions 1016, with M=0 137, mu(h)=0.319539)
+  h= 2.05: min[H_N-H_M-(N-M)/3]=0.000e+00  min[slack of (3)]=6.145e-07  min[H_N-N e(h)]=6.375e-07  (cells with deletions 978, with M=0 96, mu(h)=0.281359)
+  h= 2.20: min[H_N-H_M-(N-M)/3]=0.000e+00  min[slack of (3)]=5.579e-10  min[H_N-N e(h)]=5.789e-10  (cells with deletions 994, with M=0 100, mu(h)=0.168894)
+  h= 2.50: min[H_N-H_M-(N-M)/3]=0.000e+00  min[slack of (3)]=3.054e-08  min[H_N-N e(h)]=3.169e-08  (cells with deletions 952, with M=0 97, mu(h)=0.052122)
+  h= 3.00: min[H_N-H_M-(N-M)/3]=0.000e+00  min[slack of (3)]=2.188e-07  min[H_N-N e(h)]=2.270e-07  (cells with deletions 914, with M=0 91, mu(h)=0.004690)
+  h= 4.00: min[H_N-H_M-(N-M)/3]=0.000e+00  min[slack of (3)]=2.235e-11  min[H_N-N e(h)]=2.319e-11  (cells with deletions 829, with M=0 64, mu(h)=0.000007)
+  proof-technique limit: mu(h*) = 1/3 at h* = 1.9964468434, b* = h*^2 = 3.9857999987
+=== (1) Hessian bound ===
+  max |analytic (1/2)H'' - FD/2| = 2.29e-08
+  random: min lambda = 0.057766 (1-R = 0.036147) at M=2, d-D max=1.78e-05
+  adversarial M=2: running min lambda 0.057658 at d-D = [0. 0.]
+  adversarial M=4: running min lambda 0.057658 at d-D = [0. 0.]
+  adversarial M=6: running min lambda 0.057658 at d-D = [0. 0. 0. 0. 0. 0.]
+  adversarial M=8: running min lambda 0.057658 at d-D = [0. 0. 0. 0. 0. 0.]
+  adversarial M=10: running min lambda 0.057658 at d-D = [0. 0. 0. 0. 0. 0.]
+  overall adversarial min lambda = 0.057658 vs claimed lower bound 1-R = 0.036147; (e''(D)/(2f''(D)) = 0.057658)
+total 10.6s
+[measure] {"label": "Hessian bound (1), Jensen (2), full chain (3) float checks (rerun, truncation-safe)", "agent": "audit_dilute", "cmd": "python3 /tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_dilute/test_ineq3.py", "cwd": "/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_dilute", "start_unix": 1795697903.228, "exit_code": 0, "wall_s": 10.998, "user_cpu_s": 10.775, "sys_cpu_s": 0.048, "cpu_s": 10.823, "avg_cores": 0.984, "peak_cores_sampled": 1.083, "peak_tree_rss_MiB": 74.9, "peak_tree_pss_MiB": 68.6, "max_single_proc_rss_MiB": 75.4, "peak_processes": 1, "machine_cores": 4}

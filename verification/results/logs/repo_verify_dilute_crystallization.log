@@ -1,0 +1,5 @@
+Exact rational inequalities passed.
+Floating-point cross-checks: 607 cells, 1120 pair deletions, 240 gap Hessians.
+Uniform energy at h=2: 0.036631052707
+Uniform deletion coefficient lower bound: 0.003651833336
+[measure] {"label": "repo_verify_dilute_crystallization", "agent": "run_all", "cmd": "python3 code/verify_dilute_crystallization.py", "cwd": "/home/user/alternating-particle-chains", "start_unix": 1795700187.412, "exit_code": 0, "wall_s": 0.203, "user_cpu_s": 0.124, "sys_cpu_s": 0.0, "cpu_s": 0.124, "avg_cores": 0.613, "peak_cores_sampled": 0.989, "peak_tree_rss_MiB": 12.8, "peak_tree_pss_MiB": 7.0, "max_single_proc_rss_MiB": 15.5, "peak_processes": 1, "machine_cores": 4}

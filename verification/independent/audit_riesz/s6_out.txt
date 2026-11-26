@@ -1,0 +1,75 @@
+gradient check (N=6,p=0.3): max|analytic-fd| = 3.23e-09 (|grad| ~ 9.78e-02)
+
+=== Riesz: minimise J = E/E(U) - 1 ===
+p=0.1   N= 2: best J_float=-1.021e-14  J_mp=  2.895e-16  max|g-1|=4.79e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (1s)
+p=0.1   N= 4: best J_float=-1.743e-14  J_mp=  1.672e-15  max|g-1|=2.44e-07  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (4s)
+p=0.1   N= 6: best J_float=-1.932e-14  J_mp=  7.203e-16  max|g-1|=1.50e-07  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (8s)
+p=0.1   N= 8: best J_float=-3.064e-14  J_mp=  2.374e-15  max|g-1|=3.46e-07  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (36s)
+p=0.1   N=10: best J_float=-3.508e-14  J_mp=  3.146e-15  max|g-1|=3.97e-07  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (82s)
+p=0.1   N=12: best J_float=-3.442e-15  J_mp=  8.577e-17  max|g-1|=7.27e-08  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (84s)
+p=0.1   N=16: best J_float=-1.366e-14  J_mp=   4.25e-17  max|g-1|=3.70e-08  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (85s)
+p=0.1   N=20: best J_float=-1.887e-15  J_mp=  1.198e-22  max|g-1|=8.63e-11  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (87s)
+p=0.3   N= 2: best J_float=-9.215e-15  J_mp=  6.992e-19  max|g-1|=1.33e-09  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (88s)
+p=0.3   N= 4: best J_float=-8.993e-15  J_mp=  2.065e-17  max|g-1|=1.37e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (90s)
+p=0.3   N= 6: best J_float=-1.454e-14  J_mp=  5.273e-16  max|g-1|=6.34e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (108s)
+p=0.3   N= 8: best J_float=-1.410e-14  J_mp=  3.154e-16  max|g-1|=6.86e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (129s)
+p=0.3   N=10: best J_float=-1.155e-14  J_mp=  7.716e-16  max|g-1|=9.52e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (176s)
+p=0.3   N=12: best J_float=-1.998e-15  J_mp=  6.503e-17  max|g-1|=2.48e-08  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (178s)
+p=0.3   N=16: best J_float=-8.438e-15  J_mp=  1.175e-17  max|g-1|=1.48e-08  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (181s)
+p=0.3   N=20: best J_float=-4.552e-15  J_mp=  6.934e-20  max|g-1|=1.35e-09  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (184s)
+p=0.5   N= 2: best J_float=-2.331e-15  J_mp=  2.126e-18  max|g-1|=1.76e-09  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (185s)
+p=0.5   N= 4: best J_float=-2.554e-15  J_mp=  1.291e-16  max|g-1|=2.61e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (195s)
+p=0.5   N= 6: best J_float=-2.776e-15  J_mp=  1.229e-16  max|g-1|=2.97e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (209s)
+p=0.5   N= 8: best J_float=-3.331e-15  J_mp=  1.496e-16  max|g-1|=2.59e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (237s)
+p=0.5   N=10: best J_float=-2.887e-15  J_mp=  2.522e-16  max|g-1|=4.60e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (280s)
+p=0.5   N=12: best J_float=-1.332e-15  J_mp=  3.076e-18  max|g-1|=3.73e-09  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (283s)
+p=0.5   N=16: best J_float=-2.554e-15  J_mp=  4.593e-17  max|g-1|=1.87e-08  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (285s)
+p=0.5   N=20: best J_float=-1.443e-15  J_mp=  8.124e-23  max|g-1|=3.35e-11  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (288s)
+p=0.65  N= 2: best J_float=-2.998e-15  J_mp=  4.034e-17  max|g-1|=6.63e-09  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (289s)
+p=0.65  N= 4: best J_float=-2.776e-15  J_mp=  2.725e-16  max|g-1|=2.75e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (292s)
+p=0.65  N= 6: best J_float=-2.331e-15  J_mp=  3.583e-16  max|g-1|=3.83e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (315s)
+p=0.65  N= 8: best J_float=-2.109e-15  J_mp=  1.574e-16  max|g-1|=2.78e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (333s)
+p=0.65  N=10: best J_float=-2.109e-15  J_mp=  1.226e-16  max|g-1|=2.80e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (376s)
+p=0.65  N=12: best J_float=-2.220e-16  J_mp=  3.549e-20  max|g-1|=5.21e-10  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (378s)
+p=0.65  N=16: best J_float=-1.554e-15  J_mp=  8.227e-20  max|g-1|=7.32e-10  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (381s)
+p=0.65  N=20: best J_float=-1.221e-15  J_mp=  1.856e-19  max|g-1|=1.31e-09  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (384s)
+p=1     N= 2: best J_float=-1.110e-15  J_mp=  4.427e-18  max|g-1|=1.71e-09  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (385s)
+p=1     N= 4: best J_float=-1.110e-15  J_mp=  1.017e-16  max|g-1|=1.19e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (394s)
+p=1     N= 6: best J_float=-1.110e-15  J_mp=  2.909e-17  max|g-1|=7.07e-09  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (410s)
+p=1     N= 8: best J_float=-1.110e-15  J_mp=  4.408e-17  max|g-1|=1.28e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (440s)
+p=1     N=10: best J_float=-9.992e-16  J_mp=  1.549e-16  max|g-1|=2.81e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (497s)
+p=1     N=12: best J_float=-6.661e-16  J_mp=  3.203e-17  max|g-1|=8.06e-09  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (499s)
+p=1     N=16: best J_float=-4.441e-16  J_mp=  1.652e-18  max|g-1|=2.72e-09  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (499s)
+p=1     N=20: best J_float=-7.772e-16  J_mp=  9.112e-20  max|g-1|=6.28e-10  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (500s)
+p=2     N= 2: best J_float=-5.551e-16  J_mp=  3.017e-17  max|g-1|=2.86e-09  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (500s)
+p=2     N= 4: best J_float=-7.772e-16  J_mp=  7.492e-17  max|g-1|=5.90e-09  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (510s)
+p=2     N= 6: best J_float=-9.992e-16  J_mp=  9.506e-17  max|g-1|=9.87e-09  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (530s)
+p=2     N= 8: best J_float=-7.772e-16  J_mp=  3.495e-22  max|g-1|=1.56e-11  (L-BFGS-B); runs=24, runs stopping with J>1e-8: 0  (569s)
+p=2     N=10: best J_float=-1.110e-15  J_mp=  1.542e-16  max|g-1|=1.46e-08  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (620s)
+p=2     N=12: best J_float=-7.772e-16  J_mp=  1.249e-17  max|g-1|=2.73e-09  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (622s)
+p=2     N=16: best J_float=-9.992e-16  J_mp=  4.396e-18  max|g-1|=2.29e-09  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (625s)
+p=2     N=20: best J_float=-6.661e-16  J_mp=  2.084e-24  max|g-1|=1.41e-12  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (628s)
+p=6     N= 2: best J_float=-5.551e-16  J_mp=  6.532e-17  max|g-1|=1.75e-09  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (630s)
+p=6     N= 4: best J_float=-1.665e-15  J_mp=  2.959e-17  max|g-1|=1.60e-09  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (641s)
+p=6     N= 6: best J_float=-1.887e-15  J_mp=  1.788e-16  max|g-1|=4.76e-09  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (666s)
+p=6     N= 8: best J_float=-1.554e-15  J_mp=  1.116e-16  max|g-1|=3.98e-09  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (696s)
+p=6     N=10: best J_float=-3.220e-15  J_mp=  3.097e-16  max|g-1|=8.37e-09  (Nelder-Mead); runs=24, runs stopping with J>1e-8: 0  (747s)
+p=6     N=12: best J_float=-2.220e-15  J_mp=  4.225e-19  max|g-1|=4.07e-10  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (752s)
+p=6     N=16: best J_float=-1.554e-15  J_mp=  5.346e-18  max|g-1|=1.17e-09  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (757s)
+p=6     N=20: best J_float=-4.441e-15  J_mp=  5.065e-23  max|g-1|=3.91e-12  (L-BFGS-B); runs=12, runs stopping with J>1e-8: 0  (762s)
+
+=== Control (ii): exponential kernels, J = E_kappa/E_kappa(U) - 1 (ell = 1) ===
+kappa=0.3 N= 4: best J=-5.551e-16  max|g-1|=8.66e-08
+kappa=0.3 N= 8: best J=-8.882e-16  max|g-1|=1.43e-07
+kappa=0.3 N=12: best J= 2.234e-13  max|g-1|=1.13e-05
+kappa=3.0 N= 4: best J=-8.882e-16  max|g-1|=6.09e-09
+kappa=3.0 N= 8: best J=-7.772e-16  max|g-1|=5.42e-09
+kappa=3.0 N=12: best J=-1.110e-16  max|g-1|=4.01e-08
+
+=== Control (i): Gaussian f = exp(-r^2/4), ell = 1 (the optimiser should find J<0) ===
+Gaussian N=4: E(U)=0.999633292158  best E=0.849687099566  J=-1.5000e-01  positions=[0.0, 0.0, 2.0, 4.0]
+Gaussian N=8: E(U)=0.999633292158  best E=0.759157763177  J=-2.4056e-01  positions=[0.0, 0.0, 4.0, 8.0, 8.0, 8.0, 8.0, 8.0]
+
+Paper's X=(0,1.5,2,2.5): E = 0.924751872822; U: 0.999633292158
+time 791s
+[measure] {"label": "Riesz/exp/Gaussian local optimisers: 12 random starts per (p,N), L-BFGS-B + Nelder-Mead", "agent": "audit_riesz", "cmd": "python3 /tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_riesz/s6_optimize.py 12", "cwd": "/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_riesz", "start_unix": 1795695568.631, "exit_code": 0, "wall_s": 792.101, "user_cpu_s": 817.145, "sys_cpu_s": 0.136, "cpu_s": 817.281, "avg_cores": 1.032, "peak_cores_sampled": 2.985, "peak_tree_rss_MiB": 78.4, "peak_tree_pss_MiB": 58.5, "max_single_proc_rss_MiB": 79.0, "peak_processes": 1, "machine_cores": 4}

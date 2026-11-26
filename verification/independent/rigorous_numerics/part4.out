@@ -1,0 +1,31 @@
+== (a) repeated cells ==
+N=4 : E(U) = [0.999633292157727799276818448946 +/- 1.44e-31]  E(X) = [0.924751872822185805828917105881 +/- 3.10e-31]
+N=  8: E(U) dir [0.9996332921577277992768184 +/- 4.90e-26] four [0.9996332921577277992768184 +/- 4.90e-26] | E(X) dir [0.9247518728221858058289171 +/- 5.89e-27] four [0.9247518728221858058289171 +/- 5.89e-27]
+        overlaps with N=4 values: U True, X True;  |E_N(X)-E_4(X)| <= 7.1e-76
+N= 12: E(U) dir [0.9996332921577277992768184 +/- 4.90e-26] four [0.9996332921577277992768184 +/- 4.90e-26] | E(X) dir [0.9247518728221858058289171 +/- 5.89e-27] four [0.9247518728221858058289171 +/- 5.89e-27]
+        overlaps with N=4 values: U True, X True;  |E_N(X)-E_4(X)| <= 1.5e-75
+N= 16: E(U) dir [0.9996332921577277992768184 +/- 4.90e-26] four [0.9996332921577277992768184 +/- 4.90e-26] | E(X) dir [0.9247518728221858058289171 +/- 5.89e-27] four [0.9247518728221858058289171 +/- 5.89e-27]
+        overlaps with N=4 values: U True, X True;  |E_N(X)-E_4(X)| <= 2.3e-75
+N= 20: E(U) dir [0.9996332921577277992768184 +/- 4.90e-26] four [0.9996332921577277992768184 +/- 4.90e-26] | E(X) dir [0.9247518728221858058289171 +/- 5.89e-27] four [0.9247518728221858058289171 +/- 5.89e-27]
+        overlaps with N=4 values: U True, X True;  |E_N(X)-E_4(X)| <= 3.7e-75
+N= 40: E(U) dir [0.9996332921577277992768184 +/- 4.90e-26] four [0.9996332921577277992768184 +/- 4.90e-26] | E(X) dir [0.9247518728221858058289171 +/- 5.89e-27] four [0.9247518728221858058289171 +/- 5.89e-27]
+        overlaps with N=4 values: U True, X True;  |E_N(X)-E_4(X)| <= 1.5e-74
+
+== (b) eps r^{-2} perturbation ==
+E_{r^-2}(U) csc^2   = [1.64493406684822643647241516665 +/- 3.98e-30]    Hurwitz = [1.64493406684822643647241516665 +/- 3.98e-30]  overlap: True
+pi^2/6              = [1.64493406684822643647241516665 +/- 3.98e-30]  overlap: True
+E_{r^-2}(X) csc^2   = [3.80391002958652363434246007287 +/- 1.07e-30]    Hurwitz = [3.80391002958652363434246007287 +/- 1.07e-30]  overlap: True
+direct partial sums (M=3000, crude rigorous tail): U [1.645 +/- 2.33e-4]  X [3.804 +/- 2.57e-4]  consistent: True
+E_G(U)-E_G(X)       = [0.07488141933554199344790134 +/- 3.07e-27]
+E_2(X)-E_2(U)       = [2.158975962738297197870045 +/- 9.38e-26]  (>0, consistent with T3: U is optimal for r^-2)
+eps_max (X beats U iff eps < eps_max) = [0.03468376703952161252967443 +/- 3.44e-27]
+   eps=1/100: E(X)-E(U) = [-0.0532916597081590 +/- 2.15e-17]
+   eps=1/10: E(X)-E(U) = [0.141016176938288 +/- 2.74e-16]
+   eps=1/2: E(X)-E(U) = [1.00460656203361 +/- 3.40e-15]
+sup over Y_s (grid 1e-5) of admissible eps ~ [0.0692826092146 +/- 2.84e-14] at s ~ 0.00001  (so some Y_s beats U for every eps < this; X=Y_1/2 alone gives [0.034683767 +/- 3.96e-11])
+
+== (c) N=4 local instability along Y_s at s=0 ==
+G(0.40) = [0.1975592988 +/- 1.45e-11]  G(0.60) = [-0.3460304023 +/- 4.16e-11]
+q_s = [0.50640543844912474774 +/- 4.81e-21]   a_s = b_s(N=4, Y_s mode) = [0.90657592148867637517 +/- 1.73e-21]
+Lambda_b(pi/2) at b=a_s: [+/- 6.74e-37] ; at a_s-1e-6: [-1.3505e-6 +/- 2.61e-11] ; at a_s+1e-6: [1.3505e-6 +/- 2.32e-11]
+[measure] {"label": "Repeated cells N=8..40 + eps r^-2 threshold (csc2/Hurwitz/direct) + Y_s local threshold", "agent": "rigorous_numerics", "cmd": "python3 /tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/rigorous_numerics/part4_repeat_eps.py", "cwd": "/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/rigorous_numerics", "start_unix": 1795692544.551, "exit_code": 0, "wall_s": 0.708, "user_cpu_s": 0.666, "sys_cpu_s": 0.004, "cpu_s": 0.67, "avg_cores": 0.945, "peak_cores_sampled": 1.088, "peak_tree_rss_MiB": 26.9, "peak_tree_pss_MiB": 20.9, "max_single_proc_rss_MiB": 27.5, "peak_processes": 1, "machine_cores": 4}

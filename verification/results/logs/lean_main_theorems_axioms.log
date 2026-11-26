@@ -1,0 +1,5 @@
+'AlternatingParticleChains.admissible_gaussian_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AlternatingParticleChains.admissible_cells_and_energy_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+[measure] {"label": "lean_main_theorems_axioms", "agent": "run_all", "cmd": "lake env lean Counterexample.lean", "cwd": "/home/user/alternating-particle-chains/lean", "start_unix": 1795700164.856, "exit_code": 0, "wall_s": 8.659, "user_cpu_s": 4.824, "sys_cpu_s": 1.696, "cpu_s": 6.52, "avg_cores": 0.753, "peak_cores_sampled": 1.226, "peak_tree_rss_MiB": 4010.4, "peak_tree_pss_MiB": 3367.4, "max_single_proc_rss_MiB": 3240.9, "peak_processes": 2, "machine_cores": 4}

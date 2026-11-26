@@ -1,0 +1,11 @@
+cells tested: 240
+  worst MG-I          : 1.0309e-46
+  worst gap_excess    : 0.0
+  worst sumcontrib-Q  : 9.8432e-59
+  worst Q-sumtanh     : -2.5502e-53
+  worst brute         : 9.0048e-56
+  worst sharp         : 2.9373e-51
+  worst n_brute       : 25
+  worst n_sharp       : 208
+ALL OK  (70.7s)
+[measure] {"label": "Thm3 variational/RKHS + sharp-interface identity checks (mpmath 60 dig)", "agent": "audit_riesz", "cmd": "python3 /tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_riesz/s2_variational.py", "cwd": "/tmp/claude-0/-home-user-alternating-particle-chains/6bd0b486-9c62-5dd5-ac8e-7b4902f07e8e/scratchpad/wf/audit_riesz", "start_unix": 1795693220.935, "exit_code": 0, "wall_s": 70.942, "user_cpu_s": 70.973, "sys_cpu_s": 0.04, "cpu_s": 71.013, "avg_cores": 1.001, "peak_cores_sampled": 3.352, "peak_tree_rss_MiB": 38.5, "peak_tree_pss_MiB": 32.4, "max_single_proc_rss_MiB": 38.5, "peak_processes": 1, "machine_cores": 4}

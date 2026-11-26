@@ -1,0 +1,81 @@
+(1) f(0.65) = [0.022547 +/- 4.76e-7], f(0.66) = [-0.021931 +/- 4.73e-8]
+    certified p0 in [0.655053471918, 0.655053471918]  (sign change certified: True)
+
+(2) Riesz: certified E_p(X) > B_R(X) > E_p(U)
+  p=1/10  near-uniform N=4 eps=1e-3                E-B_R =       2.172e-8  B_R-E_U =       2.872e-8  rad(E)=1.5e-88  certified: True
+  p=1/10  period-doubling N=6 eps=1e-2             E-B_R =       7.414e-6  B_R-E_U =       5.745e-6  rad(E)=2.2e-88  certified: True
+  p=1/10  clustered pairs N=4                      E-B_R =         0.2696  B_R-E_U =         0.2707  rad(E)=1.6e-88  certified: True
+  p=1/10  paper Gaussian cell (3/2,1/2,1/2,3/2)    E-B_R =       0.003265  B_R-E_U =        0.01673  rad(E)=1.5e-88  certified: True
+  p=1/10  random-ish N=8                           E-B_R =       0.006542  B_R-E_U =        0.01588  rad(E)=3.0e-88  certified: True
+  p=1/10  tiny gap N=2                             E-B_R =          1.415  B_R-E_U =          1.522  rad(E)=9.6e-89  certified: True
+  p=3/10  near-uniform N=4 eps=1e-3                E-B_R =       6.724e-8  B_R-E_U =       1.102e-7  rad(E)=2.5e-88  certified: True
+  p=3/10  period-doubling N=6 eps=1e-2             E-B_R =       2.249e-5  B_R-E_U =       2.203e-5  rad(E)=3.4e-88  certified: True
+  p=3/10  clustered pairs N=4                      E-B_R =          1.273  B_R-E_U =          1.579  rad(E)=2.9e-88  certified: True
+  p=3/10  paper Gaussian cell (3/2,1/2,1/2,3/2)    E-B_R =        0.01167  B_R-E_U =        0.06587  rad(E)=2.5e-88  certified: True
+  p=3/10  random-ish N=8                           E-B_R =        0.02349  B_R-E_U =        0.06523  rad(E)=4.5e-88  certified: True
+  p=3/10  tiny gap N=2                             E-B_R =          26.99  B_R-E_U =          34.97  rad(E)=6.7e-88  certified: True
+  p=1/2   near-uniform N=4 eps=1e-3                E-B_R =       1.141e-7  B_R-E_U =       2.268e-7  rad(E)=1.5e-89  certified: True
+  p=1/2   period-doubling N=6 eps=1e-2             E-B_R =       3.746e-5  B_R-E_U =       4.537e-5  rad(E)=3.4e-89  certified: True
+  p=1/2   clustered pairs N=4                      E-B_R =          3.522  B_R-E_U =          5.268  rad(E)=9.1e-89  certified: True
+  p=1/2   paper Gaussian cell (3/2,1/2,1/2,3/2)    E-B_R =        0.02242  B_R-E_U =         0.1396  rad(E)=1.5e-89  certified: True
+  p=1/2   random-ish N=8                           E-B_R =        0.04553  B_R-E_U =         0.1442  rad(E)=5.5e-89  certified: True
+  p=1/2   tiny gap N=2                             E-B_R =          394.7  B_R-E_U =          604.1  rad(E)=4.5e-87  certified: True
+  p=13/20 near-uniform N=4 eps=1e-3                E-B_R =       1.491e-7  B_R-E_U =       3.395e-7  rad(E)=1.9e-88  certified: True
+  p=13/20 period-doubling N=6 eps=1e-2             E-B_R =       4.835e-5  B_R-E_U =       6.791e-5  rad(E)=2.4e-88  certified: True
+  p=13/20 clustered pairs N=4                      E-B_R =          6.915  B_R-E_U =          11.77  rad(E)=4.8e-88  certified: True
+  p=13/20 paper Gaussian cell (3/2,1/2,1/2,3/2)    E-B_R =        0.03186  B_R-E_U =         0.2137  rad(E)=1.9e-88  certified: True
+  p=13/20 random-ish N=8                           E-B_R =        0.06531  B_R-E_U =         0.2281  rad(E)=3.2e-88  certified: True
+  p=13/20 tiny gap N=2                             E-B_R =       2.914e+3  B_R-E_U =       5.028e+3  rad(E)=9.7e-86  certified: True
+  p=1     near-uniform N=4 eps=1e-3                E-B_R =       2.272e-7  B_R-E_U =       6.931e-7  rad(E)=2.8e-89  certified: True
+  p=1     period-doubling N=6 eps=1e-2             E-B_R =       7.174e-5  B_R-E_U =      0.0001386  rad(E)=6.2e-89  certified: True
+  p=1     clustered pairs N=4                      E-B_R =          30.34  B_R-E_U =          68.28  rad(E)=8.1e-88  certified: True
+  p=1     paper Gaussian cell (3/2,1/2,1/2,3/2)    E-B_R =        0.05776  B_R-E_U =         0.4621  rad(E)=1.3e-89  certified: True
+  p=1     random-ish N=8                           E-B_R =         0.1218  B_R-E_U =         0.5330  rad(E)=1.2e-88  certified: True
+  p=1     tiny gap N=2                             E-B_R =       3.069e+5  B_R-E_U =       6.931e+5  rad(E)=2.7e-84  certified: True
+  p=2     near-uniform N=4 eps=1e-3                E-B_R =       3.864e-7  B_R-E_U =       2.467e-6  rad(E)=1.6e-89  certified: True
+  p=2     period-doubling N=6 eps=1e-2             E-B_R =      0.0001153  B_R-E_U =      0.0004936  rad(E)=3.9e-89  certified: True
+  p=2     clustered pairs N=4                      E-B_R =       1.775e+3  B_R-E_U =       8.223e+3  rad(E)=9.8e-86  certified: True
+  p=2     paper Gaussian cell (3/2,1/2,1/2,3/2)    E-B_R =         0.1485  B_R-E_U =          2.010  rad(E)=2.9e-89  certified: True
+  p=2     random-ish N=8                           E-B_R =         0.3571  B_R-E_U =          2.928  rad(E)=2.0e-88  certified: True
+  p=2     tiny gap N=2                             E-B_R =      1.775e+11  B_R-E_U =      8.225e+11  rad(E)=4.3e-78  certified: True
+  p=6     near-uniform N=4 eps=1e-3                E-B_R =       2.246e-7  B_R-E_U =       2.070e-5  rad(E)=1.7e-89  certified: True
+  p=6     period-doubling N=6 eps=1e-2             E-B_R =       6.137e-5  B_R-E_U =       0.004142  rad(E)=4.2e-89  certified: True
+  p=6     clustered pairs N=4                      E-B_R =      1.445e+10  B_R-E_U =      9.856e+11  rad(E)=1.2e-77  certified: True
+  p=6     paper Gaussian cell (3/2,1/2,1/2,3/2)    E-B_R =         0.4140  B_R-E_U =          61.19  rad(E)=3.5e-88  certified: True
+  p=6     random-ish N=8                           E-B_R =          2.795  B_R-E_U =          276.6  rad(E)=1.2e-86  certified: True
+  p=6     tiny gap N=2                             E-B_R =      1.445e+34  B_R-E_U =      9.856e+35  rad(E)=9.0e-54  certified: True
+
+(3) Exponential kernel: certified E_k(X) > B1(X) > E_k(U) and identity E-B1 = (1/4N) sum t Delta^2
+  kappa=1/20  near-uniform N=4 eps=1e-3                E-B1 =       6.247e-9  B1-EU =      7.806e-12  identity ball contains 0: True  certified: True
+  kappa=1/20  period-doubling N=6 eps=1e-2             E-B1 =       2.497e-6  B1-EU =       1.561e-9  identity ball contains 0: True  certified: True
+  kappa=1/20  clustered pairs N=4                      E-B1 =        0.02448  B1-EU =       1.530e-5  identity ball contains 0: True  certified: True
+  kappa=1/20  paper Gaussian cell (3/2,1/2,1/2,3/2)    E-B1 =       2.924e-6  B1-EU =       3.903e-6  identity ball contains 0: True  certified: True
+  kappa=1/20  random-ish N=8                           E-B1 =       6.723e-5  B1-EU =       2.030e-6  identity ball contains 0: True  certified: True
+  kappa=1/20  tiny gap N=2                             E-B1 =        0.02498  B1-EU =       1.561e-5  identity ball contains 0: True  certified: True
+  kappa=3/10  near-uniform N=4 eps=1e-3                E-B1 =       3.691e-8  B1-EU =       1.638e-9  identity ball contains 0: True  certified: True
+  kappa=3/10  period-doubling N=6 eps=1e-2             E-B1 =       1.445e-5  B1-EU =       3.276e-7  identity ball contains 0: True  certified: True
+  kappa=3/10  clustered pairs N=4                      E-B1 =         0.1427  B1-EU =       0.003165  identity ball contains 0: True  certified: True
+  kappa=3/10  paper Gaussian cell (3/2,1/2,1/2,3/2)    E-B1 =      0.0005898  B1-EU =      0.0008160  identity ball contains 0: True  certified: True
+  kappa=3/10  random-ish N=8                           E-B1 =       0.001794  B1-EU =      0.0004287  identity ball contains 0: True  certified: True
+  kappa=3/10  tiny gap N=2                             E-B1 =         0.1457  B1-EU =       0.003229  identity ball contains 0: True  certified: True
+  kappa=1     near-uniform N=4 eps=1e-3                E-B1 =       9.837e-8  B1-EU =       4.543e-8  identity ball contains 0: True  certified: True
+  kappa=1     period-doubling N=6 eps=1e-2             E-B1 =       3.346e-5  B1-EU =       9.086e-6  identity ball contains 0: True  certified: True
+  kappa=1     clustered pairs N=4                      E-B1 =         0.3723  B1-EU =        0.07987  identity ball contains 0: True  certified: True
+  kappa=1     paper Gaussian cell (3/2,1/2,1/2,3/2)    E-B1 =        0.01165  B1-EU =        0.02208  identity ball contains 0: True  certified: True
+  kappa=1     random-ish N=8                           E-B1 =        0.02278  B1-EU =        0.01270  identity ball contains 0: True  certified: True
+  kappa=1     tiny gap N=2                             E-B1 =         0.3808  B1-EU =        0.08132  identity ball contains 0: True  certified: True
+  kappa=3     near-uniform N=4 eps=1e-3                E-B1 =       2.943e-8  B1-EU =       1.840e-7  identity ball contains 0: True  certified: True
+  kappa=3     period-doubling N=6 eps=1e-2             E-B1 =       8.119e-6  B1-EU =       3.680e-5  identity ball contains 0: True  certified: True
+  kappa=3     clustered pairs N=4                      E-B1 =         0.4754  B1-EU =         0.4002  identity ball contains 0: True  certified: True
+  kappa=3     paper Gaussian cell (3/2,1/2,1/2,3/2)    E-B1 =        0.01396  B1-EU =        0.09856  identity ball contains 0: True  certified: True
+  kappa=3     random-ish N=8                           E-B1 =        0.02772  B1-EU =        0.08509  identity ball contains 0: True  certified: True
+  kappa=3     tiny gap N=2                             E-B1 =         0.4975  B1-EU =         0.4076  identity ball contains 0: True  certified: True
+  kappa=10    near-uniform N=4 eps=1e-3                E-B1 =      3.091e-13  B1-EU =       2.270e-9  identity ball contains 0: True  certified: True
+  kappa=10    period-doubling N=6 eps=1e-2             E-B1 =      8.271e-11  B1-EU =       4.543e-7  identity ball contains 0: True  certified: True
+  kappa=10    clustered pairs N=4                      E-B1 =         0.4298  B1-EU =         0.4749  identity ball contains 0: True  certified: True
+  kappa=10    paper Gaussian cell (3/2,1/2,1/2,3/2)    E-B1 =       2.239e-5  B1-EU =       0.006602  identity ball contains 0: True  certified: True
+  kappa=10    random-ish N=8                           E-B1 =      0.0003136  B1-EU =        0.01631  identity ball contains 0: True  certified: True
+  kappa=10    tiny gap N=2                             E-B1 =         0.5000  B1-EU =         0.4999  identity ball contains 0: True  certified: True
+
+ALL CERTIFIED (0.2s)
+[measure] {"label": "T3_arb_certificates", "agent": "run_all", "cmd": "python3 s7_arb_certify.py", "cwd": "/home/user/alternating-particle-chains/verification/independent/audit_riesz", "start_unix": 1795700199.219, "exit_code": 0, "wall_s": 0.306, "user_cpu_s": 0.218, "sys_cpu_s": 0.016, "cpu_s": 0.234, "avg_cores": 0.764, "peak_cores_sampled": 0.982, "peak_tree_rss_MiB": 31.5, "peak_tree_pss_MiB": 25.5, "max_single_proc_rss_MiB": 32.0, "peak_processes": 1, "machine_cores": 4}

@@ -1,0 +1,1604 @@
+{
+ "4_0.25": {
+  "N": 4,
+  "b": 0.25,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 1.6057920455932617
+ },
+ "4_0.5": {
+  "N": 4,
+  "b": 0.5,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 1.6419425010681152
+ },
+ "4_0.8": {
+  "N": 4,
+  "b": 0.8,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 2.1383516788482666
+ },
+ "4_1.0": {
+  "N": 4,
+  "b": 1.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999996330472,
+    "hess_min_eig": 0.11355846403404522,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.029697895050049
+ },
+ "4_1.08": {
+  "N": 4,
+  "b": 1.08,
+  "interior_critical_points": [
+   {
+    "delta": 1.1102230246251565e-16,
+    "min_gap": 0.9999999999320068,
+    "hess_min_eig": 0.2071615825185808,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.4487462043762207
+ },
+ "4_1.2": {
+  "N": 4,
+  "b": 1.2,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999999989476,
+    "hess_min_eig": 0.336648572615156,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.2356081008911133
+ },
+ "4_1.5": {
+  "N": 4,
+  "b": 1.5,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999999913589,
+    "hess_min_eig": 0.5876451259949506,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.8880507946014404
+ },
+ "4_2.0": {
+  "N": 4,
+  "b": 2.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.999999999998687,
+    "hess_min_eig": 0.7918850077392912,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.5707406997680664
+ },
+ "4_2.3": {
+  "N": 4,
+  "b": 2.3,
+  "interior_critical_points": [
+   {
+    "delta": 1.1102230246251565e-16,
+    "min_gap": 0.9999999999646055,
+    "hess_min_eig": 0.8220561273709904,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.5785150527954102
+ },
+ "4_2.47": {
+  "N": 4,
+  "b": 2.47,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999999998593,
+    "hess_min_eig": 0.8184191115569248,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.6847877502441406
+ },
+ "4_2.6": {
+  "N": 4,
+  "b": 2.6,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999999973781,
+    "hess_min_eig": 0.8079341537935988,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.5556619167327881
+ },
+ "4_3.0": {
+  "N": 4,
+  "b": 3.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999999921199,
+    "hess_min_eig": 0.745958124359319,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.4795563220977783
+ },
+ "4_4.0": {
+  "N": 4,
+  "b": 4.0,
+  "interior_critical_points": [
+   {
+    "delta": 1.1102230246251565e-16,
+    "min_gap": 0.9999999999984587,
+    "hess_min_eig": 0.5128099801451554,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.3409852981567383
+ },
+ "6_0.25": {
+  "N": 6,
+  "b": 0.25,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 2.1875505447387695
+ },
+ "6_0.5": {
+  "N": 6,
+  "b": 0.5,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 1.8524153232574463
+ },
+ "6_0.8": {
+  "N": 6,
+  "b": 0.8,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 1.903259515762329
+ },
+ "6_1.0": {
+  "N": 6,
+  "b": 1.0,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 1.9980204105377197
+ },
+ "6_1.08": {
+  "N": 6,
+  "b": 1.08,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999991890701,
+    "hess_min_eig": 0.06733806612875519,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.7704782485961914
+ },
+ "6_1.2": {
+  "N": 6,
+  "b": 1.2,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999999916833,
+    "hess_min_eig": 0.168819861767507,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.4784932136535645
+ },
+ "6_1.5": {
+  "N": 6,
+  "b": 1.5,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999997550728,
+    "hess_min_eig": 0.3646040728139556,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.2209947109222412
+ },
+ "6_2.0": {
+  "N": 6,
+  "b": 2.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999992232658,
+    "hess_min_eig": 0.521216218115783,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.8717584609985352
+ },
+ "6_2.3": {
+  "N": 6,
+  "b": 2.3,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999998003912,
+    "hess_min_eig": 0.5453418771783144,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.8634495735168457
+ },
+ "6_2.47": {
+  "N": 6,
+  "b": 2.47,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999994378277,
+    "hess_min_eig": 0.5440315075641403,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.8189945220947266
+ },
+ "6_2.6": {
+  "N": 6,
+  "b": 2.6,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999997524409,
+    "hess_min_eig": 0.5375783426078519,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.9727561473846436
+ },
+ "6_3.0": {
+  "N": 6,
+  "b": 3.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999992908064,
+    "hess_min_eig": 0.4970227829224879,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.8943884372711182
+ },
+ "6_4.0": {
+  "N": 6,
+  "b": 4.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999918268783,
+    "hess_min_eig": 0.3418640092512092,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.7321844100952148
+ },
+ "8_0.25": {
+  "N": 8,
+  "b": 0.25,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 1.9698641300201416
+ },
+ "8_0.5": {
+  "N": 8,
+  "b": 0.5,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 2.2799134254455566
+ },
+ "8_0.8": {
+  "N": 8,
+  "b": 0.8,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 2.5194003582000732
+ },
+ "8_1.0": {
+  "N": 8,
+  "b": 1.0,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 2.302849054336548
+ },
+ "8_1.08": {
+  "N": 8,
+  "b": 1.08,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999979181982,
+    "hess_min_eig": 0.028867159660828052,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.1934897899627686
+ },
+ "8_1.2": {
+  "N": 8,
+  "b": 1.2,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999970835471,
+    "hess_min_eig": 0.10948573371668034,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.2400307655334473
+ },
+ "8_1.5": {
+  "N": 8,
+  "b": 1.5,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999987127908,
+    "hess_min_eig": 0.26503138479956073,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.4146885871887207
+ },
+ "8_2.0": {
+  "N": 8,
+  "b": 2.0,
+  "interior_critical_points": [
+   {
+    "delta": 1.1102230246251565e-16,
+    "min_gap": 0.9999999957179475,
+    "hess_min_eig": 0.3888288407416511,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.618501901626587
+ },
+ "8_2.3": {
+  "N": 8,
+  "b": 2.3,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.999999999599891,
+    "hess_min_eig": 0.40816903838960733,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.179901123046875
+ },
+ "8_2.47": {
+  "N": 8,
+  "b": 2.47,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.999999999803763,
+    "hess_min_eig": 0.407532411483453,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.1918950080871582
+ },
+ "8_2.6": {
+  "N": 8,
+  "b": 2.6,
+  "interior_critical_points": [
+   {
+    "delta": -1.1102230246251565e-16,
+    "min_gap": 0.9999999999783002,
+    "hess_min_eig": 0.4028592976271343,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.965735912322998
+ },
+ "8_3.0": {
+  "N": 8,
+  "b": 3.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999998777134,
+    "hess_min_eig": 0.37267928453925786,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.9646880626678467
+ },
+ "8_4.0": {
+  "N": 8,
+  "b": 4.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999969250661,
+    "hess_min_eig": 0.2563951222418665,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 0.9510645866394043
+ },
+ "10_0.25": {
+  "N": 10,
+  "b": 0.25,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 2.476942300796509
+ },
+ "10_0.5": {
+  "N": 10,
+  "b": 0.5,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 2.5372931957244873
+ },
+ "10_0.8": {
+  "N": 10,
+  "b": 0.8,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 2.684889316558838
+ },
+ "10_1.0": {
+  "N": 10,
+  "b": 1.0,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 2.624497175216675
+ },
+ "10_1.08": {
+  "N": 10,
+  "b": 1.08,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999978365641,
+    "hess_min_eig": 0.014636435883910162,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.4125189781188965
+ },
+ "10_1.2": {
+  "N": 10,
+  "b": 1.2,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999984290904,
+    "hess_min_eig": 0.08087099049328257,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.4013118743896484
+ },
+ "10_1.5": {
+  "N": 10,
+  "b": 1.5,
+  "interior_critical_points": [
+   {
+    "delta": 1.1102230246251565e-16,
+    "min_gap": 0.9999999982079898,
+    "hess_min_eig": 0.2087125868733104,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.033825159072876
+ },
+ "10_2.0": {
+  "N": 10,
+  "b": 2.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999954476997,
+    "hess_min_eig": 0.3102430203250335,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.7751548290252686
+ },
+ "10_2.3": {
+  "N": 10,
+  "b": 2.3,
+  "interior_critical_points": [
+   {
+    "delta": 1.1102230246251565e-16,
+    "min_gap": 0.9999999945881265,
+    "hess_min_eig": 0.3262056010681147,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.409632682800293
+ },
+ "10_2.47": {
+  "N": 10,
+  "b": 2.47,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999993103353,
+    "hess_min_eig": 0.3258325603682858,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.464709997177124
+ },
+ "10_2.6": {
+  "N": 10,
+  "b": 2.6,
+  "interior_critical_points": [
+   {
+    "delta": -2.220446049250313e-16,
+    "min_gap": 0.9999999974913797,
+    "hess_min_eig": 0.32215971386744613,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.41190767288208
+ },
+ "10_3.0": {
+  "N": 10,
+  "b": 3.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999998804271,
+    "hess_min_eig": 0.29810886384426505,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.3878090381622314
+ },
+ "10_4.0": {
+  "N": 10,
+  "b": 4.0,
+  "interior_critical_points": [
+   {
+    "delta": -2.220446049250313e-16,
+    "min_gap": 0.9999999983639872,
+    "hess_min_eig": 0.2051149600587052,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.2674221992492676
+ },
+ "12_0.25": {
+  "N": 12,
+  "b": 0.25,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 2.8415820598602295
+ },
+ "12_0.5": {
+  "N": 12,
+  "b": 0.5,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 2.6852569580078125
+ },
+ "12_0.8": {
+  "N": 12,
+  "b": 0.8,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 2.751312255859375
+ },
+ "12_1.0": {
+  "N": 12,
+  "b": 1.0,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 2.7696616649627686
+ },
+ "12_1.08": {
+  "N": 12,
+  "b": 1.08,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999999207032,
+    "hess_min_eig": 0.008268892242383686,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.8642749786376953
+ },
+ "12_1.2": {
+  "N": 12,
+  "b": 1.2,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999934304988,
+    "hess_min_eig": 0.06426705477773915,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.7940380573272705
+ },
+ "12_1.5": {
+  "N": 12,
+  "b": 1.5,
+  "interior_critical_points": [
+   {
+    "delta": 1.1102230246251565e-16,
+    "min_gap": 0.9999999957104734,
+    "hess_min_eig": 0.17238361857285087,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.054393768310547
+ },
+ "12_2.0": {
+  "N": 12,
+  "b": 2.0,
+  "interior_critical_points": [
+   {
+    "delta": -1.1102230246251565e-16,
+    "min_gap": 0.9999999915673928,
+    "hess_min_eig": 0.25815358304202585,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.9132933616638184
+ },
+ "12_2.3": {
+  "N": 12,
+  "b": 2.3,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999996249773,
+    "hess_min_eig": 0.2716843421666107,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.5771522521972656
+ },
+ "12_2.47": {
+  "N": 12,
+  "b": 2.47,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999987458394,
+    "hess_min_eig": 0.2714369922221319,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.6947910785675049
+ },
+ "12_2.6": {
+  "N": 12,
+  "b": 2.6,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999997245558,
+    "hess_min_eig": 0.2684068881999394,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.6675364971160889
+ },
+ "12_3.0": {
+  "N": 12,
+  "b": 3.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999917702945,
+    "hess_min_eig": 0.2484079394109625,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.7635736465454102
+ },
+ "12_4.0": {
+  "N": 12,
+  "b": 4.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999889178854,
+    "hess_min_eig": 0.1709286024455338,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 1.4222195148468018
+ },
+ "16_0.25": {
+  "N": 16,
+  "b": 0.25,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 3.324904441833496
+ },
+ "16_0.5": {
+  "N": 16,
+  "b": 0.5,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 3.6148841381073
+ },
+ "16_0.8": {
+  "N": 16,
+  "b": 0.8,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 3.463724136352539
+ },
+ "16_1.0": {
+  "N": 16,
+  "b": 1.0,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 3.9549167156219482
+ },
+ "16_1.08": {
+  "N": 16,
+  "b": 1.08,
+  "interior_critical_points": [],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": false,
+  "time_s": 4.187492847442627
+ },
+ "16_1.2": {
+  "N": 16,
+  "b": 1.2,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999857800602,
+    "hess_min_eig": 0.04582478071744714,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 3.7472500801086426
+ },
+ "16_1.5": {
+  "N": 16,
+  "b": 1.5,
+  "interior_critical_points": [
+   {
+    "delta": 1.1102230246251565e-16,
+    "min_gap": 0.9999999970050569,
+    "hess_min_eig": 0.12811324312463113,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 3.049102306365967
+ },
+ "16_2.0": {
+  "N": 16,
+  "b": 2.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999987230863,
+    "hess_min_eig": 0.19332424098054204,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 3.1089885234832764
+ },
+ "16_2.3": {
+  "N": 16,
+  "b": 2.3,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999994512572,
+    "hess_min_eig": 0.2036463027534683,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.5876638889312744
+ },
+ "16_2.47": {
+  "N": 16,
+  "b": 2.47,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999990864026,
+    "hess_min_eig": 0.2035091352463058,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.7677714824676514
+ },
+ "16_2.6": {
+  "N": 16,
+  "b": 2.6,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999991559422,
+    "hess_min_eig": 0.2012598485586788,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.7276039123535156
+ },
+ "16_3.0": {
+  "N": 16,
+  "b": 3.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999991374451,
+    "hess_min_eig": 0.18629369193767498,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.4635777473449707
+ },
+ "16_4.0": {
+  "N": 16,
+  "b": 4.0,
+  "interior_critical_points": [
+   {
+    "delta": 0.0,
+    "min_gap": 0.9999999975359316,
+    "hess_min_eig": 0.1281960484467436,
+    "is_U": true,
+    "gaps": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  ],
+  "interior_local_minima_nonU": [],
+  "U_is_local_min": true,
+  "time_s": 2.183899164199829
+ }
+}
